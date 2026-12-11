@@ -1,0 +1,1981 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ماتريل تانية (الترم الأول) | 2027</title>
+  <meta name="description" content="الفرقة الثانية • شعبة الرياضيات • كلية التربية - جامعة سوهاج | فهرس المواد وجدول الامتحانات وأرقام الجلوس للترم الأول 2027" />
+
+  <!-- بيانات المعاينة عند مشاركة رابط الموقع على واتساب وتليجرام -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://materialsamryadah27.wuaze.com" />
+  <meta property="og:title" content="ماتريل تانية (الترم الأول) | 2027" />
+  <meta property="og:description" content="الفرقة الثانية • شعبة الرياضيات • كلية التربية - جامعة سوهاج | فهرس المواد وجدول الامتحانات وأرقام الجلوس والعداد التنازلي" />
+
+  <!-- خط عربي عصري فائق الوضوح بجميع الأوزان الحقيقية لمنع التبكسل والسُمك الصناعي -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- تحميل Tailwind CSS وتكوين الخطوط والوضع الداكن -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Alexandria"', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            display: ['"Alexandria"', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- تحسين نعومة ووضوح الخط العربي على جميع الشاشات ومنع التبكسل -->
+  <style>
+    html, body {
+      font-family: 'Alexandria', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+  </style>
+
+  <!-- تفعيل الوضع الداكن مبكرًا لمنع الوميض عند التحميل -->
+  <script>
+    (function () {
+      try {
+        const savedTheme = localStorage.getItem('study2027_theme');
+        if (savedTheme === 'dark' || (!savedTheme && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {
+        // تجاهل أخطاء التخزين المحلي في حال تقييده داخل iFrame
+      }
+    })();
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased leading-relaxed min-h-screen flex flex-col selection:bg-indigo-500 selection:text-white">
+
+  <!-- البانر الذكي العلوي للامتحان القادم مع العداد التنازلي الحي بالثانية -->
+  <div id="next-exam-banner" class="hidden bg-gradient-to-l from-indigo-700 via-indigo-600 to-blue-600 text-white border-b border-indigo-400/30">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+      <div class="flex items-start sm:items-center gap-3 min-w-0">
+        <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-white/15 border border-white/15 shrink-0 mt-0.5 sm:mt-0">
+          <svg class="w-5 h-5 text-amber-300" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6l4 2m6-2a10 10 0 11-20 0 10 10 0 0120 0z" />
+          </svg>
+        </span>
+        <div class="min-w-0">
+          <div class="flex flex-wrap items-center gap-1.5 text-xs sm:text-sm">
+            <span class="font-bold text-amber-300">الامتحان القادم:</span>
+            <span id="next-exam-title" class="font-display font-extrabold text-sm sm:text-base"></span>
+            <span class="hidden sm:inline text-indigo-200/70">•</span>
+            <span id="next-exam-date" class="text-indigo-100 text-xs font-medium"></span>
+          </div>
+          <!-- مربعات العداد التنازلي الحي -->
+          <div class="flex flex-wrap items-center gap-1.5 mt-1.5 text-xs font-display font-extrabold tabular-nums">
+            <span class="bg-black/15 border border-white/15 px-2.5 py-0.5 rounded-lg"><span id="cd-days">0</span> يوم</span>
+            <span class="bg-black/15 border border-white/15 px-2.5 py-0.5 rounded-lg"><span id="cd-hours">0</span> ساعة</span>
+            <span class="bg-black/15 border border-white/15 px-2.5 py-0.5 rounded-lg"><span id="cd-mins">0</span> دقيقة</span>
+            <span class="bg-indigo-950/35 text-amber-200 border border-amber-300/40 px-2.5 py-0.5 rounded-lg"><span id="cd-secs">0</span> ثانية</span>
+          </div>
+        </div>
+      </div>
+
+      <a id="next-exam-link" href="#" target="_blank" rel="noopener noreferrer"
+         class="inline-flex items-center justify-center gap-1.5 bg-white text-indigo-700 hover:bg-indigo-50 font-display font-extrabold px-4 py-2 rounded-xl text-xs sm:text-sm transition shrink-0 shadow-sm">
+        <span>فتح مجلد المادة</span>
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+        </svg>
+      </a>
+    </div>
+  </div>
+
+  <!-- الترويسة الرئيسية (Header) -->
+  <header class="bg-gradient-to-bl from-indigo-700 via-blue-800 to-slate-900 dark:from-indigo-950 dark:via-slate-900 dark:to-slate-950 text-white shadow-lg">
+    <div class="max-w-5xl mx-auto px-4 pt-6 pb-8 sm:py-9">
+      <!-- الصف العلوي: الشارة + الحقوق + أزرار المشاركة والوضع الداكن -->
+      <div class="flex flex-wrap items-center justify-between gap-2.5 mb-5">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="inline-flex items-center gap-2 bg-white/12 border border-white/20 backdrop-blur-sm px-3.5 py-1 rounded-full text-xs font-semibold text-indigo-50">
+            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+            الترم الأول • 2027
+          </span>
+          <span class="inline-flex items-center gap-1.5 bg-white/10 border border-white/20 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-medium text-indigo-100">
+            <span>إعداد:</span>
+            <span dir="ltr" class="tracking-wide">𝐿.𝐸𝑠𝑙𝑎𝑚 𝐴𝑙𝑠𝑎𝑏𝑎ℎ</span>
+          </span>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="header-share-btn" type="button"
+                  class="inline-flex items-center gap-1.5 bg-white/12 hover:bg-white/20 border border-white/20 px-3.5 py-2 rounded-xl text-xs font-semibold transition cursor-pointer">
+            <svg class="w-4 h-4 text-indigo-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z" />
+            </svg>
+            <span>مشاركة الفهرس</span>
+          </button>
+          <button id="theme-toggle" type="button" aria-label="تبديل الوضع الفاتح والداكن"
+                  class="inline-flex items-center gap-1.5 bg-white/12 hover:bg-white/20 border border-white/20 px-3.5 py-2 rounded-xl text-xs font-semibold transition cursor-pointer">
+            <svg id="icon-sun" class="w-4 h-4 hidden text-amber-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2m0 14v2m9-9h-2M5 12H3m15.364 6.364l-1.414-1.414M7.05 7.05L5.636 5.636m12.728 0l-1.414 1.414M7.05 16.95l-1.414 1.414M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+            </svg>
+            <svg id="icon-moon" class="w-4 h-4 text-indigo-100" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3a7 7 0 009.79 9.79z" />
+            </svg>
+            <span id="theme-label">الوضع الداكن</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- العنوان وأزرار المجلد الرئيسي -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-5">
+        <div>
+          <h1 class="font-display text-2xl sm:text-4xl font-extrabold tracking-tight leading-snug">
+            ماتريل تانيه (الترم الأول) | 2027
+          </h1>
+          <p class="text-indigo-100/90 text-sm sm:text-base mt-2 font-medium">
+            الفرقة الثانية — شعبة الرياضيات | كلية التربية - جامعة سوهاج
+          </p>
+        </div>
+
+        <!-- أزرار الوصول السريع للمجلد الرئيسي ومجلد التربوي -->
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 shrink-0">
+          <a href="https://drive.google.com/drive/folders/1161frHexdgYvZLz5TabSQC6NhEdzlgQp?usp=sharing"
+             target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center justify-center gap-2 bg-white text-indigo-900 hover:bg-indigo-50 active:scale-[0.99] font-display font-extrabold px-5 py-3 rounded-2xl shadow-md shadow-black/15 transition text-sm">
+            <svg class="w-5 h-5 text-indigo-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2V7z" />
+            </svg>
+            <span>فتح المجلد الرئيسي على Drive</span>
+            <svg class="w-4 h-4 text-indigo-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+            </svg>
+          </a>
+          <a href="https://drive.google.com/drive/folders/1-W9hPuFknf5eGYW153oyPDhDdztnp6Ob"
+             target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center justify-center gap-2 bg-white/12 hover:bg-white/20 border border-white/25 text-white active:scale-[0.99] font-display font-bold px-4 py-3 rounded-2xl transition text-sm">
+            <svg class="w-4 h-4 text-emerald-300 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2V7z" />
+            </svg>
+            <span>مجلد المواد التربوي</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- المحتوى الرئيسي -->
+  <main class="max-w-5xl w-full mx-auto px-4 py-6 flex-1">
+
+    <!-- التبويبات الرئيسية: فهرس المواد / جدول الامتحانات / أرقام الجلوس -->
+    <div class="grid grid-cols-3 gap-1.5 sm:gap-2 p-1.5 bg-slate-200/70 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 rounded-2xl mb-5" role="tablist" aria-label="الأقسام الرئيسية">
+      <button id="tab-courses" type="button" role="tab" aria-selected="true"
+              class="flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 py-2 sm:py-2.5 px-1.5 sm:px-4 rounded-xl text-[11px] sm:text-sm font-display font-bold sm:font-extrabold leading-tight text-center transition cursor-pointer">
+        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zm10 0a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zm10 0a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
+        </svg>
+        <span>فهرس المواد</span>
+      </button>
+      <button id="tab-schedule" type="button" role="tab" aria-selected="false"
+              class="flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 py-2 sm:py-2.5 px-1.5 sm:px-4 rounded-xl text-[11px] sm:text-sm font-display font-bold sm:font-extrabold leading-tight text-center transition cursor-pointer">
+        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+        </svg>
+        <span>جدول الامتحانات</span>
+      </button>
+      <button id="tab-seats" type="button" role="tab" aria-selected="false"
+              class="flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 py-2 sm:py-2.5 px-1.5 sm:px-4 rounded-xl text-[11px] sm:text-sm font-display font-bold sm:font-extrabold leading-tight text-center transition cursor-pointer">
+        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V8a2 2 0 00-2-2h-5m-4 0V5a2 2 0 114 0v1m-4 0a2 2 0 104 0m-5 8a2 2 0 100-4 2 2 0 000 4zm0 0c1.306 0 2.417.835 2.83 2M9 14a3.001 3.001 0 00-2.83 2M15 11h3m-3 4h2" />
+        </svg>
+        <span>أرقام الجلوس</span>
+      </button>
+    </div>
+
+    <!-- شريط البحث والتصفية الفرعية (يظهر داخل تبويب فهرس المواد) -->
+    <section id="courses-toolbar" aria-label="أدوات البحث والتصفية" class="bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 rounded-2xl p-4 shadow-sm mb-6 space-y-4">
+      <!-- شريط البحث الفوري -->
+      <div class="relative">
+        <span class="absolute inset-y-0 right-3.5 flex items-center pointer-events-none text-slate-400">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" />
+          </svg>
+        </span>
+        <input id="search-input" type="search" autocomplete="off"
+               placeholder="ابحث باسم المادة أو اسم الدكتور..."
+               class="w-full bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 rounded-xl pr-11 pl-10 py-3 text-sm sm:text-base outline-none transition placeholder:text-slate-400" />
+        <button id="clear-search" type="button" aria-label="مسح البحث"
+                class="hidden absolute inset-y-0 left-3 flex items-center text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- أزرار التصفية السريعة -->
+      <div class="flex flex-wrap items-center gap-2" role="group" aria-label="تصفية المواد">
+        <button data-filter="all" type="button"
+                class="filter-chip px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition cursor-pointer">
+          الكل
+        </button>
+        <button data-filter="major" type="button"
+                class="filter-chip px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition cursor-pointer">
+          التخصص
+        </button>
+        <button data-filter="edu" type="button"
+                class="filter-chip px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition cursor-pointer">
+          التربوي
+        </button>
+        <button data-filter="elective" type="button"
+                class="filter-chip px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition cursor-pointer">
+          الاختياري
+        </button>
+        <button data-filter="favorites" type="button"
+                class="filter-chip inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition cursor-pointer">
+          <svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+          </svg>
+          <span>المفضلة</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- عرض جدول الامتحانات (Timeline) -->
+    <section id="schedule-view" class="hidden space-y-6 mb-8">
+      <div>
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h2 class="font-display text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white">
+              جدول امتحانات مواد التخصص
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+              خط زمني مرتب بالتاريخ والتوقيت مع الفواصل الزمنية
+            </p>
+          </div>
+        </div>
+        <div id="schedule-list" class="space-y-3"></div>
+      </div>
+
+      <!-- قسم امتحانات المواد التربوية -->
+      <div class="bg-emerald-50/80 dark:bg-emerald-950/25 border border-emerald-200/90 dark:border-emerald-900/60 rounded-2xl p-5">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+          <div>
+            <span class="inline-block bg-emerald-600 text-white text-[11px] font-bold px-2.5 py-0.5 rounded-lg mb-1.5">
+              فترة الامتحانات: 10 – 17 يناير 2027
+            </span>
+            <h3 class="font-display text-base sm:text-lg font-extrabold text-emerald-950 dark:text-emerald-200">
+              امتحانات المواد التربوية
+            </h3>
+            <p class="text-xs sm:text-sm text-emerald-900/75 dark:text-emerald-300/80 mt-0.5">
+              مواعيد وتوقيتات امتحانات المواد التربوية وفق الجدول الرسمي
+            </p>
+          </div>
+          <a href="https://drive.google.com/drive/folders/1-W9hPuFknf5eGYW153oyPDhDdztnp6Ob"
+             target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-display font-bold px-4 py-2.5 rounded-xl text-xs sm:text-sm transition shrink-0 shadow-sm">
+            <span>فتح مجلد المواد التربوي</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+            </svg>
+          </a>
+        </div>
+        <div id="schedule-edu-list" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+      </div>
+    </section>
+
+    <!-- عرض أرقام الجلوس والبحث بالاسم أو الرقم -->
+    <section id="seats-view" class="hidden space-y-5 mb-8" aria-label="الاستعلام عن أرقام الجلوس">
+      <!-- بطاقة رقم الجلوس المثبت على جهاز الطالب -->
+      <div id="pinned-seat-box" class="hidden"></div>
+
+      <!-- صندوق البحث السريع في كشف أرقام الجلوس -->
+      <div class="bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 rounded-2xl p-4 sm:p-5 shadow-sm space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="font-display text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white">
+              الاستعلام عن رقم الجلوس
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-0.5">
+              شعبة الرياضيات (المستوى الثاني والمستوى الأول) | الفصل الدراسي الأول 2026 / 2027
+            </p>
+          </div>
+          <button id="toggle-all-seats" type="button"
+                  class="inline-flex items-center gap-1.5 bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 font-semibold px-3.5 py-2 rounded-xl text-xs transition cursor-pointer">
+            <svg class="w-4 h-4 text-indigo-600 dark:text-indigo-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 10h16M4 14h16M4 18h16" />
+            </svg>
+            <span id="toggle-all-seats-label">عرض الكشف كاملًا</span>
+          </button>
+        </div>
+
+        <div class="relative">
+          <span class="absolute inset-y-0 right-3.5 flex items-center pointer-events-none text-slate-400">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" />
+            </svg>
+          </span>
+          <input id="seat-search-input" type="search" autocomplete="off"
+                 placeholder="اكتب اسمك (مثال: أحمد محمد) أو رقم الجلوس..."
+                 class="w-full bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 rounded-xl pr-11 pl-10 py-3.5 text-sm sm:text-base outline-none transition placeholder:text-slate-400" />
+          <button id="clear-seat-search" type="button" aria-label="مسح بحث رقم الجلوس"
+                  class="hidden absolute inset-y-0 left-3 flex items-center text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 cursor-pointer">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <p id="seats-status-text" class="text-xs text-slate-500 dark:text-slate-400 font-medium"></p>
+      </div>
+
+      <!-- نتائج البحث عن أرقام الجلوس -->
+      <div id="seats-results" class="space-y-3"></div>
+    </section>
+
+    <!-- عرض بطاقات فهرس المواد -->
+    <div id="courses-view" class="space-y-8">
+      <!-- القسم الأول: مواد التخصص -->
+      <section id="section-major">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div class="flex items-center gap-2.5">
+            <span class="w-2 h-7 rounded-full bg-gradient-to-b from-indigo-500 to-blue-700"></span>
+            <div>
+              <h2 class="font-display text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white">
+                مواد التخصص
+              </h2>
+              <p class="text-xs text-slate-500 dark:text-slate-400">مرتبة زمنيًا حسب موعد الامتحان</p>
+            </div>
+          </div>
+        </div>
+        <div id="grid-major" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      </section>
+
+      <!-- القسم الثاني: المواد التربوية -->
+      <section id="section-edu">
+        <!-- شريط وصول سريع لمجلد المواد التربوية المجمع -->
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-4 bg-emerald-50/85 dark:bg-emerald-950/25 border border-emerald-200/90 dark:border-emerald-900/60 rounded-2xl p-4">
+          <div class="flex items-center gap-2.5">
+            <span class="w-2 h-7 rounded-full bg-gradient-to-b from-emerald-500 to-teal-600"></span>
+            <div>
+              <h2 class="font-display text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white">
+                المواد التربوية
+              </h2>
+              <p class="text-xs text-emerald-800 dark:text-emerald-400 font-semibold">
+                مرتبة زمنيًا حسب موعد الامتحان (10 – 17 يناير 2027)
+              </p>
+            </div>
+          </div>
+          <a href="https://drive.google.com/drive/folders/1-W9hPuFknf5eGYW153oyPDhDdztnp6Ob"
+             target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-2.5 rounded-xl text-xs sm:text-sm font-display font-bold transition shadow-sm">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2V7z" />
+            </svg>
+            <span>فتح مجلد المواد التربوي</span>
+          </a>
+        </div>
+        <div id="grid-edu" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      </section>
+    </div>
+
+    <!-- رسالة عدم وجود نتائج -->
+    <div id="empty-state" class="hidden text-center py-14 px-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl">
+      <div class="w-12 h-12 mx-auto mb-3 rounded-2xl bg-indigo-50 dark:bg-slate-800 flex items-center justify-center text-indigo-500">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+      </div>
+      <h3 id="empty-title" class="font-display font-bold text-slate-800 dark:text-slate-100 mb-1">لا توجد نتائج مطابقة</h3>
+      <p id="empty-desc" class="text-sm text-slate-500 dark:text-slate-400">جرّب البحث بكلمة أخرى أو اختر «الكل».</p>
+    </div>
+
+  </main>
+
+  <!-- التذييل (Footer) -->
+  <footer class="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 mt-10">
+    <div class="max-w-5xl mx-auto px-4 pt-6 pb-20 sm:py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="text-center sm:text-right">
+        <p class="font-display font-extrabold text-sm sm:text-base text-slate-800 dark:text-slate-100">
+          ماتريل تانية (الترم الأول) | 2027
+        </p>
+        <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
+          الفرقة الثانية • شعبة الرياضيات • كلية التربية - جامعة سوهاج
+        </p>
+      </div>
+      <button id="footer-share-btn" type="button"
+              class="inline-flex items-center gap-2 bg-indigo-600 hover:bg-indigo-700 active:scale-[0.99] text-white font-display font-bold px-4 py-2.5 rounded-xl text-xs sm:text-sm shadow-sm shadow-indigo-600/20 transition cursor-pointer">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z" />
+        </svg>
+        <span>نسخ رسالة المشاركة</span>
+      </button>
+    </div>
+
+    <!-- شريط الحقوق والتحويل المباشر على واتساب -->
+    <div class="border-t border-slate-100 dark:border-slate-800/80 bg-slate-50/70 dark:bg-slate-950/50">
+      <div class="max-w-5xl mx-auto px-4 py-3.5 pb-20 sm:pb-3.5 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400">
+        <p class="text-center sm:text-right">
+          إعداد وتطوير: <span class="font-semibold text-slate-800 dark:text-slate-200 tracking-wide">L.Eslam • 𝓢𝓸𝓵𝓵𝓸𝓶</span> — جميع الحقوق محفوظة © 2027
+        </p>
+        <a href="https://wa.me/201009645094?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20L.Eslam%20(𝓢𝓸𝓵𝓵𝓸𝓶)%D8%8C%20%D8%AA%D9%88%D8%A7%D8%B5%D9%84%D8%AA%20%D9%85%D8%B9%D9%83%20%D9%85%D9%86%20%D9%85%D9%88%D9%82%D8%B9%20%D9%85%D8%A7%D8%AA%D8%B1%D9%8A%D9%84%20%D8%AA%D8%A7%D9%86%D9%8A%D8%A9%202027"
+           target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-1.5 text-emerald-700 dark:text-emerald-400 hover:text-emerald-800 dark:hover:text-emerald-300 font-semibold transition">
+          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+          </svg>
+          <span>تواصل عبر واتساب (L.Eslam)</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- زر «طمّنّي» العائم لجرعات التشجيع السريعة -->
+  <button id="reassure-fab" type="button" aria-label="طمّنّي - جرعة تشجيع سريعة"
+          class="fixed bottom-5 left-4 z-40 inline-flex items-center gap-2 bg-gradient-to-l from-indigo-600 to-blue-600 hover:from-indigo-700 hover:to-blue-700 active:scale-95 text-white font-display font-bold px-4 py-3 rounded-2xl shadow-lg shadow-indigo-600/30 border border-white/20 transition cursor-pointer">
+    <svg class="w-4 h-4 text-amber-300 shrink-0" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M12 2l2.09 6.26L20 10l-5.91 1.74L12 18l-2.09-6.26L4 10l5.91-1.74L12 2zm7 12l1.18 3.55L23.5 18.7l-3.32 1.15L19 23.4l-1.18-3.55-3.32-1.15 3.32-1.15L19 14z" />
+    </svg>
+    <span class="text-xs sm:text-sm">طمّنّي</span>
+  </button>
+
+  <!-- نافذة «طمّنّي» لرسائل التحفيز الفكاهية -->
+  <div id="reassure-modal" role="dialog" aria-modal="true" aria-labelledby="reassure-heading"
+       class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/60 backdrop-blur-sm">
+    <div id="reassure-dialog"
+         class="w-full max-w-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl shadow-2xl overflow-hidden">
+      <!-- ترويسة النافذة -->
+      <div class="bg-gradient-to-l from-indigo-700 via-indigo-600 to-blue-600 text-white px-5 py-4 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-2.5">
+          <span class="w-9 h-9 rounded-xl bg-white/15 border border-white/20 flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5 text-amber-300" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 2l2.09 6.26L20 10l-5.91 1.74L12 18l-2.09-6.26L4 10l5.91-1.74L12 2z" />
+            </svg>
+          </span>
+          <div>
+            <h2 id="reassure-heading" class="font-display font-extrabold text-base leading-tight">جرعة طمأنة سريعة</h2>
+            <p class="text-[11px] text-indigo-100/90 font-medium">خد نفس عميق وكمّل مذاكرة</p>
+          </div>
+        </div>
+        <button id="reassure-close" type="button" aria-label="إغلاق النافذة"
+                class="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white transition cursor-pointer">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- محتوى الرسالة -->
+      <div class="p-5 sm:p-6">
+        <div class="flex items-center justify-between gap-2 mb-3">
+          <span id="reassure-tag"
+                class="inline-flex items-center bg-indigo-50 dark:bg-indigo-950/70 text-indigo-700 dark:text-indigo-300 border border-indigo-200/80 dark:border-indigo-800 px-2.5 py-1 rounded-lg text-[11px] font-bold">
+            حكمة رياضيات
+          </span>
+          <span id="reassure-counter" class="text-[11px] font-semibold text-slate-400 tabular-nums">جرعة #1</span>
+        </div>
+
+        <div class="bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700/80 rounded-2xl p-4 sm:p-5 min-h-[112px] flex items-center justify-center text-center">
+          <p id="reassure-text" class="text-sm sm:text-base font-semibold text-slate-800 dark:text-slate-100 leading-loose transition-opacity duration-150"></p>
+        </div>
+
+        <!-- أزرار التحكم -->
+        <div class="flex items-center gap-2 mt-5">
+          <button id="reassure-next" type="button"
+                  class="flex-1 inline-flex items-center justify-center gap-2 bg-indigo-600 hover:bg-indigo-700 active:scale-[0.98] text-white font-display font-bold py-3 px-4 rounded-xl text-xs sm:text-sm shadow-sm shadow-indigo-600/20 transition cursor-pointer">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+            </svg>
+            <span>جرعة تانية</span>
+          </button>
+          <button id="reassure-copy" type="button" title="نسخ الرسالة"
+                  class="inline-flex items-center justify-center gap-1.5 bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 font-semibold py-3 px-4 rounded-xl text-xs sm:text-sm transition cursor-pointer shrink-0">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+            </svg>
+            <span>نسخ</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- إشعار Toast السريع -->
+  <div id="toast" role="status" aria-live="polite"
+       class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[60] pointer-events-none opacity-0 translate-y-3 transition-all duration-200 bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 px-4 py-2.5 rounded-xl shadow-xl text-xs sm:text-sm font-semibold flex items-center gap-2 whitespace-nowrap">
+    <svg class="w-4 h-4 text-emerald-400 dark:text-emerald-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+    </svg>
+    <span id="toast-message"></span>
+  </div>
+
+  <!-- منطق التطبيق الكامل -->
+  <script>
+    (function () {
+      'use strict';
+
+      // =====================================================
+      // 1. بيانات المواد الدراسية (التخصص + التربوي) وفق الجدول الرسمي
+      // =====================================================
+      const COURSES = [
+        // مواد التخصص (مرتبة زمنيًا حسب جدول الامتحانات الرسمي)
+        {
+          id: 'diff-eq',
+          category: 'major',
+          elective: false,
+          badgeLabel: 'تخصص',
+          name: 'معادلات تفاضلية',
+          doctor: 'د/ مها صديق',
+          lectures: '9 محاضرات',
+          studyTime: 'تخلص في 9 ساعات',
+          isDanger: false,
+          note: '',
+          examDateShort: 'الأحد 20 ديسمبر 2026',
+          examTimeShort: '09:00 – 10:00 ص',
+          examText: 'الأحد 20 ديسمبر 2026 | 09:00 – 10:00 ص',
+          examISO: '2026-12-20T09:00:00+02:00',
+          url: 'https://drive.google.com/drive/folders/1N5j8K_9jKsFc17eoX4LZ2QxCIQwX-_rw',
+          icon: 'curve'
+        },
+        {
+          id: 'intro-stat',
+          category: 'major',
+          elective: false,
+          badgeLabel: 'تخصص',
+          name: 'مقدمة في الإحصاء',
+          doctor: 'د/ أسامة راشد',
+          lectures: '7 محاضرات',
+          studyTime: 'تخلص في 6 ساعات',
+          isDanger: false,
+          note: '',
+          examDateShort: 'الثلاثاء 22 ديسمبر 2026',
+          examTimeShort: '10:15 – 11:15 ص',
+          examText: 'الثلاثاء 22 ديسمبر 2026 | 10:15 – 11:15 ص',
+          examISO: '2026-12-22T10:15:00+02:00',
+          url: 'https://drive.google.com/drive/folders/1anNhSTPlkFixsfVDPFVb6QBWUvXgJjoc',
+          icon: 'chart'
+        },
+        {
+          id: 'linear-alg',
+          category: 'major',
+          elective: false,
+          badgeLabel: 'تخصص',
+          name: 'جبر خطي',
+          doctor: 'د/ محمد المرسي',
+          lectures: '5 محاضرات',
+          studyTime: 'تخلص في 4 ساعات',
+          isDanger: false,
+          note: '',
+          examDateShort: 'الخميس 24 ديسمبر 2026',
+          examTimeShort: '11:30 ص – 12:30 م',
+          examText: 'الخميس 24 ديسمبر 2026 | 11:30 ص – 12:30 م',
+          examISO: '2026-12-24T11:30:00+02:00',
+          url: 'https://drive.google.com/drive/folders/1EGxSnlbKPZmvWJ8pwrfvrkRki2uSBL2c',
+          icon: 'matrix'
+        },
+        {
+          id: 'statics-2',
+          category: 'major',
+          elective: false,
+          badgeLabel: 'تخصص',
+          name: 'استاتيكا 2',
+          doctor: 'د/ حسين عبد الصبور',
+          lectures: '8 محاضرات',
+          studyTime: 'تخلص في 8 ساعات',
+          isDanger: false,
+          note: '',
+          examDateShort: 'الأحد 27 ديسمبر 2026',
+          examTimeShort: '10:15 – 11:15 ص',
+          examText: 'الأحد 27 ديسمبر 2026 | 10:15 – 11:15 ص',
+          examISO: '2026-12-27T10:15:00+02:00',
+          url: 'https://drive.google.com/drive/folders/1UQ2YdPpwAdnkf5NXbYsZX38H4ImJcpei',
+          icon: 'scale'
+        },
+        {
+          id: 'calc-3',
+          category: 'major',
+          elective: false,
+          badgeLabel: 'تخصص',
+          name: 'حسبان 3',
+          doctor: 'أ.د/ السيد السنوسي',
+          lectures: '9 محاضرات',
+          studyTime: 'هتخلص علينا 🙂',
+          isDanger: true,
+          note: '',
+          examDateShort: 'الثلاثاء 29 ديسمبر 2026',
+          examTimeShort: '10:15 – 11:15 ص',
+          examText: 'الثلاثاء 29 ديسمبر 2026 | 10:15 – 11:15 ص',
+          examISO: '2026-12-29T10:15:00+02:00',
+          url: 'https://drive.google.com/drive/folders/1hn1YBC554y6OToAEvdH-5QSdU6vrUvwH',
+          icon: 'integral'
+        },
+        {
+          id: 'biomath',
+          category: 'major',
+          elective: false,
+          badgeLabel: 'تخصص',
+          name: 'رياضيات حيوية',
+          doctor: 'أ.د/ إبراهيم عطيت الله',
+          lectures: '6 محاضرات',
+          studyTime: 'تخلص في 5 ساعات',
+          isDanger: false,
+          note: '',
+          examDateShort: 'الخميس 31 ديسمبر 2026',
+          examTimeShort: '10:15 – 11:15 ص',
+          examText: 'الخميس 31 ديسمبر 2026 | 10:15 – 11:15 ص',
+          examISO: '2026-12-31T10:15:00+02:00',
+          url: 'https://drive.google.com/drive/folders/1qBmvGKL-xYXzW-wr2SRallaI-w849m2r',
+          icon: 'dna'
+        },
+        {
+          id: 'solid-geo',
+          category: 'major',
+          elective: false,
+          badgeLabel: 'تخصص',
+          name: 'هندسة فراغية',
+          doctor: 'أ.د/ حسام سيف',
+          lectures: '8 محاضرات',
+          studyTime: 'هتخلص علينا 🙂',
+          isDanger: true,
+          note: '',
+          examDateShort: 'الثلاثاء 5 يناير 2027',
+          examTimeShort: '03:15 – 04:15 م',
+          examText: 'الثلاثاء 5 يناير 2027 | 03:15 – 04:15 م',
+          examISO: '2027-01-05T15:15:00+02:00',
+          url: 'https://drive.google.com/drive/folders/11pm2fpN4PDYwsDFSOb5rML1iLavEklIf',
+          icon: 'cube'
+        },
+
+        // المواد التربوية (مرتبة زمنيًا حسب جدول الامتحانات الرسمي)
+        {
+          id: 'edu-profession',
+          category: 'edu',
+          elective: false,
+          badgeLabel: 'تربوي',
+          name: 'مهنة التعليم وأدوار المعلم',
+          doctor: 'أ.د/ فيفي + أ.د/ خديجة عبد العزيز',
+          lectures: '10 محاضرات',
+          studyTime: 'تخلص في 5 ساعات',
+          isDanger: false,
+          note: 'محاضرة 8 كانت امتحان',
+          examDateShort: 'الأحد 10 يناير 2027',
+          examTimeShort: '12:45 – 01:45 م',
+          examText: 'الأحد 10 يناير 2027 | 12:45 – 01:45 م',
+          examISO: '2027-01-10T12:45:00+02:00',
+          url: 'https://drive.google.com/drive/folders/15q9ceGoPZwekjkUntUFofRudmYyJpXaa',
+          icon: 'teacher'
+        },
+        {
+          id: 'edu-micro',
+          category: 'edu',
+          elective: false,
+          badgeLabel: 'تربوي',
+          name: 'تدريس مصغر 1',
+          doctor: 'د/ حشمت',
+          lectures: '10 محاضرات',
+          studyTime: 'تخلص في 5 ساعات',
+          isDanger: false,
+          note: '',
+          examDateShort: 'الثلاثاء 12 يناير 2027',
+          examTimeShort: '03:15 – 04:15 م',
+          examText: 'الثلاثاء 12 يناير 2027 | 03:15 – 04:15 م',
+          examISO: '2027-01-12T15:15:00+02:00',
+          url: 'https://drive.google.com/drive/folders/1dybTZ_jgPBdpMPgo4fXq1px3XiFMNdfQ',
+          icon: 'board'
+        },
+        {
+          id: 'edu-thinking',
+          category: 'edu',
+          elective: false,
+          badgeLabel: 'تربوي',
+          name: 'المنهج وتعليم التفكير في مجال التخصص',
+          doctor: 'د/ أحمد عبد المغيث',
+          lectures: '7 محاضرات',
+          studyTime: 'تخلص في 4 ساعات',
+          isDanger: false,
+          note: '',
+          examDateShort: 'الخميس 14 يناير 2027',
+          examTimeShort: '09:00 – 10:00 ص',
+          examText: 'الخميس 14 يناير 2027 | 09:00 – 10:00 ص',
+          examISO: '2027-01-14T09:00:00+02:00',
+          url: 'https://drive.google.com/drive/folders/1Ts8JE9UcYuQUDr5L-u80eXGyo2eIBacu',
+          icon: 'bulb'
+        },
+        {
+          id: 'edu-elearning',
+          category: 'edu',
+          elective: true,
+          badgeLabel: 'تربوي',
+          name: 'التعليم الإلكتروني',
+          doctor: 'أ.د/ حسن سلامة',
+          lectures: '8 محاضرات',
+          studyTime: 'تخلص في 4 ساعات',
+          isDanger: false,
+          note: '',
+          examDateShort: 'الأحد 17 يناير 2027',
+          examTimeShort: '03:15 – 04:15 م',
+          examText: 'الأحد 17 يناير 2027 | 03:15 – 04:15 م',
+          examISO: '2027-01-17T15:15:00+02:00',
+          url: 'https://drive.google.com/drive/folders/1R67HjkRgWCCEf5bo2cn_qjZuX6zrQh8Y',
+          icon: 'laptop'
+        },
+        {
+          id: 'edu-curriculum',
+          category: 'edu',
+          elective: true,
+          badgeLabel: 'تربوي',
+          name: 'تطوير المنهج في مجال التخصص',
+          doctor: 'د/ طه عمار',
+          lectures: '5 محاضرات',
+          studyTime: 'تخلص في 3 ساعات',
+          isDanger: false,
+          note: '',
+          examDateShort: 'الأحد 17 يناير 2027',
+          examTimeShort: '03:15 – 04:15 م',
+          examText: 'الأحد 17 يناير 2027 | 03:15 – 04:15 م',
+          examISO: '2027-01-17T15:15:00+02:00',
+          url: 'https://drive.google.com/drive/folders/1J2Dijan2yibdbBpenUvLDIsihokKi1dG',
+          icon: 'layers'
+        }
+      ];
+
+      // =====================================================
+      // 2. أيقونات SVG لكل مادة دراسية
+      // =====================================================
+      const ICONS = {
+        curve: '<path stroke-linecap="round" stroke-linejoin="round" d="M3 17c3-9 6-9 9 0s6 9 9 0" />',
+        chart: '<path stroke-linecap="round" stroke-linejoin="round" d="M4 19h16M7 16V9m5 7V5m5 11v-4" />',
+        matrix: '<path stroke-linecap="round" stroke-linejoin="round" d="M6 4H4v16h2M18 4h2v16h-2M9 9h.01M15 9h.01M9 15h.01M15 15h.01" />',
+        scale: '<path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m-7-4l3-9 3 9H5zm8 0l3-9 3 9h-6zM4 7h16" />',
+        integral: '<path stroke-linecap="round" stroke-linejoin="round" d="M15 4c-2 0-3 1.5-3 4v8c0 2.5-1 4-3 4M8 12h8" />',
+        dna: '<path stroke-linecap="round" stroke-linejoin="round" d="M7 4c0 4 10 4 10 8s-10 4-10 8M17 4c0 4-10 4-10 8s10 4 10 8M8 7h8M8 17h8" />',
+        cube: '<path stroke-linecap="round" stroke-linejoin="round" d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3zm0 9l8-4.5M12 12v9M12 12L4 7.5" />',
+        bulb: '<path stroke-linecap="round" stroke-linejoin="round" d="M9 18h6m-5 3h4M12 3a6 6 0 00-4 10.5c.6.6 1 1.4 1 2.5h6c0-1.1.4-1.9 1-2.5A6 6 0 0012 3z" />',
+        board: '<path stroke-linecap="round" stroke-linejoin="round" d="M3 5h18v11H3V5zm9 11v4m-4 0h8" />',
+        laptop: '<path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16v10H4V6zm-2 12h20" />',
+        layers: '<path stroke-linecap="round" stroke-linejoin="round" d="M12 4l9 5-9 5-9-5 9-5zm-9 9l9 5 9-5" />',
+        teacher: '<path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5zm0 0v6m-5-3.2V19c0 1.2 2.2 2 5 2s5-.8 5-2v-2.2" />'
+      };
+
+      // =====================================================
+      // 3. دوال مساعدة (المفضلة، التطبيع العربي، النسخ، الإشعارات)
+      // =====================================================
+
+      /** استرجاع المفضلة من localStorage بأمان */
+      function loadFavorites() {
+        try {
+          const raw = localStorage.getItem('study2027_favorites');
+          const parsed = raw ? JSON.parse(raw) : [];
+          return Array.isArray(parsed) ? parsed : [];
+        } catch (e) {
+          return [];
+        }
+      }
+
+      /** حفظ المفضلة في localStorage بأمان */
+      function saveFavorites(list) {
+        try {
+          localStorage.setItem('study2027_favorites', JSON.stringify(list));
+        } catch (e) {
+          // تجاهل أخطاء التخزين المحلي إن وُجدت
+        }
+      }
+
+      /** تطبيع النصوص العربية والأرقام الهندية لتسهيل البحث الدقيق */
+      function normalizeArabic(text) {
+        if (!text) return '';
+        return String(text)
+          .toLowerCase()
+          .replace(/[٠-٩]/g, function (d) { return String('٠١٢٣٤٥٦٧٨٩'.indexOf(d)); })
+          .replace(/[۰-۹]/g, function (d) { return String('۰۱۲۳۴۵۶۷۸۹'.indexOf(d)); })
+          .replace(/[\u064B-\u065F\u0670]/g, '')
+          .replace(/[أإآ]/g, 'ا')
+          .replace(/ة/g, 'ه')
+          .replace(/[ىی]/g, 'ي')
+          .replace(/ک/g, 'ك')
+          .replace(/\s+/g, ' ')
+          .trim();
+      }
+
+      /** إظهار إشعار Toast مؤقت أسفل الشاشة */
+      let toastTimer = null;
+      function showToast(message) {
+        const toastEl = document.getElementById('toast');
+        const msgEl = document.getElementById('toast-message');
+        if (!toastEl || !msgEl) return;
+
+        msgEl.textContent = message;
+        toastEl.classList.remove('opacity-0', 'translate-y-3');
+        toastEl.classList.add('opacity-100', 'translate-y-0');
+
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toastEl.classList.remove('opacity-100', 'translate-y-0');
+          toastEl.classList.add('opacity-0', 'translate-y-3');
+        }, 2300);
+      }
+
+      /** نسخ نص إلى الحافظة باستخدام document.execCommand('copy') المتوافق مع iFrame */
+      function copyText(text, successMsg) {
+        try {
+          const textarea = document.createElement('textarea');
+          textarea.value = text;
+          textarea.setAttribute('readonly', '');
+          textarea.style.position = 'fixed';
+          textarea.style.top = '-9999px';
+          textarea.style.opacity = '0';
+          document.body.appendChild(textarea);
+          textarea.select();
+          textarea.setSelectionRange(0, textarea.value.length);
+
+          const copied = document.execCommand('copy');
+          document.body.removeChild(textarea);
+
+          if (copied) {
+            showToast(successMsg || 'تم النسخ بنجاح');
+            return;
+          }
+        } catch (e) {
+          // الانتقال إلى المحاولة البديلة أدناه
+        }
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () {
+            showToast(successMsg || 'تم النسخ بنجاح');
+          }).catch(function () {
+            showToast('تعذّر النسخ التلقائي');
+          });
+        } else {
+          showToast('تعذّر النسخ التلقائي');
+        }
+      }
+
+      /** حساب وتنسيق أيام الفاصل الفعلية بين امتحانين (استبعاد يوم الامتحان نفسه) */
+      function formatDaysGap(calendarDiffDays) {
+        if (calendarDiffDays <= 0) return 'في نفس اليوم';
+        const gapDays = calendarDiffDays - 1;
+        if (gapDays === 0) return 'بدون فاصل (اليوم التالي مباشرة)';
+        if (gapDays === 1) return 'فاصل يوم واحد';
+        if (gapDays === 2) return 'فاصل يومان';
+        if (gapDays >= 3 && gapDays <= 10) return 'فاصل ' + gapDays + ' أيام';
+        return 'فاصل ' + gapDays + ' يومًا';
+      }
+
+      // =====================================================
+      // 3.5 كشف أرقام الجلوس (المستوى الثاني - شعبة الرياضيات)
+      // =====================================================
+      const SEATS_DATA = [
+        [5025, 'آلاء عامر هاشم محمد', 'مستجد'],
+        [5026, 'آلاء ياسر السيد أحمد', 'مستجد'],
+        [5027, 'أحمد أمين محمود محمد', 'مستجد'],
+        [5028, 'أحمد أشرف أحمد فرغلي حسين', 'مستجد'],
+        [5029, 'أحمد جابر حماده حسن', 'مستجد'],
+        [5030, 'أحمد حسن محمد حسن محمد', 'مستجد'],
+        [5031, 'أحمد حسين السيد محمود', 'مستجد'],
+        [5032, 'أحمد رجب محمد محمد', 'مستجد'],
+        [5033, 'أحمد عاطف العارف محمد', 'مستجد'],
+        [5034, 'أحمد محمد أحمد محمد', 'مستجد'],
+        [5035, 'أروا برهان راجح أحمد نصار', 'مستجد'],
+        [5036, 'إسلام الصباح مهدي عبد المنعم', 'مستجد'],
+        [5037, 'أسماء محمد أحمد عبد الرحمن', 'مستجد'],
+        [5038, 'آلاء سعيد فتوح هاشم', 'مستجد'],
+        [5039, 'المعتصم بالله محمد حنفي أحمد', 'مستجد'],
+        [5040, 'أمنية أحمد عبد اللاه محمد', 'مستجد'],
+        [5041, 'إيلاريا أمجد أيوب شحاته', 'مستجد'],
+        [5042, 'إيمان سلمان أحمد سلمان', 'مستجد'],
+        [5043, 'إيمان صابر محمود محمد علي', 'مستجد'],
+        [5044, 'تسنيم علاء الدين صبحي راشد', 'مستجد'],
+        [5045, 'تسنيم محمد شعبان عبد الرحيم', 'مستجد'],
+        [5046, 'جهاد محمد همام إمام همام', 'مستجد'],
+        [5047, 'حسن محمد حسن عبد القادر إمام', 'مستجد'],
+        [5048, 'حسناء حسن فتحي سليمان', 'مستجد'],
+        [5049, 'حلمي رجب محمد حلمي محمد', 'مستجد'],
+        [5050, 'حنين حفني أحمد حفني', 'مستجد'],
+        [5051, 'خالد حسن سلطان حسين محمود', 'مستجد'],
+        [5052, 'داليا حامد خلف الله عوض', 'مستجد'],
+        [5053, 'دينا حازم حسني قناوي', 'مستجد'],
+        [5054, 'راندا عصام فايز خله خليل', 'مستجد'],
+        [5055, 'رحمه عبد الناصر عيسى محمد', 'مستجد'],
+        [5056, 'رنا عصام محمد عبد الحميد عبد الموجود', 'مستجد'],
+        [5057, 'رودينا خالد إبراهيم سيد', 'مستجد'],
+        [5058, 'رويدا أحمد عبداللاه محمد', 'مستجد'],
+        [5059, 'زياد خالد محمد عبد السلام محمود', 'مستجد'],
+        [5060, 'ساره عبد النور شنوده عبد النور', 'مستجد'],
+        [5061, 'ساندرا مجدي رشدي سدره', 'مستجد'],
+        [5062, 'سلمى سيد أحمد سيد', 'مستجد'],
+        [5063, 'سلمى شبانه محمد أحمد عبد الواحد', 'مستجد'],
+        [5064, 'سلمى محمد علي عبد الحافظ عواجه', 'مستجد'],
+        [5065, 'شروق خلف عبد العاطي السيد حماد', 'مستجد'],
+        [5066, 'شهد عادل عبد الحميد أحمد', 'مستجد'],
+        [5067, 'شهد محمد أحمد محمد', 'مستجد'],
+        [5068, 'شيماء فرج رضوان علي', 'مستجد'],
+        [5069, 'صادق رجب صادق محمد', 'مستجد'],
+        [5070, 'علي أحمد علي محمد عبد الرحمن', 'مستجد'],
+        [5071, 'عمر حسن طه محمد', 'مستجد'],
+        [5072, 'عمر خميس علي حسنين', 'مستجد'],
+        [5073, 'عمرو حسني عبداللاه علي', 'مستجد'],
+        [5074, 'فرحه عباس عبد الرحمن أحمد', 'مستجد'],
+        [5075, 'فوزيه محى الدين فهمي عبد الغني', 'مستجد'],
+        [5076, 'كارين هاني عاطف شحاته', 'مستجد'],
+        [5077, 'كيرياكوس مجدي مريد سليمان', 'مستجد'],
+        [5078, 'مؤمن أشرف محمد عبداللطيف', 'مستجد'],
+        [5079, 'محمد أوسامه محمد حافظ', 'مستجد'],
+        [5080, 'محمد ثروت عبد الباسط عبد المجيد', 'مستجد'],
+        [5081, 'محمد سيد عبدالعليم محمود', 'مستجد'],
+        [5082, 'محمد شعبان حلمي عبد المعطي قطب', 'مستجد'],
+        [5083, 'محمد صابر عبد المجيد عامر', 'مستجد'],
+        [5084, 'محمد علي إبراهيم أحمد', 'مستجد'],
+        [5085, 'محمد علي أحمد السيد', 'مستجد'],
+        [5086, 'محمد محمود محمد عبد الجواد يونس', 'مستجد'],
+        [5087, 'محمد ناصر فهمي عبد الحميد', 'مستجد'],
+        [5088, 'محمد هاني عثمان محمد', 'مستجد'],
+        [5089, 'محمد طارق أحمد محمد', 'مستجد'],
+        [5090, 'محمود أيمن السيد محمد موسى', 'مستجد'],
+        [5091, 'محمود عليو أحمد عثمان', 'مستجد'],
+        [5092, 'مدحت أعظم محمد عبداللاه', 'مستجد'],
+        [5093, 'مروان محمد فوزي عبد العليم', 'مستجد'],
+        [5094, 'مريم طلعت فخري صليب', 'مستجد'],
+        [5095, 'مريم مصطفى عبد العاطي السيد حماد', 'مستجد'],
+        [5096, 'مريم يوسف منير زكي', 'مستجد'],
+        [5097, 'مصطفى حسن أحمد عبد الحليم', 'مستجد'],
+        [5098, 'مصطفى صابر إبراهيم شلقامي', 'مستجد'],
+        [5099, 'معاذ محمد أحمد راجي محمود', 'مستجد'],
+        [5100, 'مكاريوس جرجس فؤاد موسى', 'مستجد'],
+        [5101, 'ملك عباس عبد الفتاح بخيت إبراهيم', 'مستجد'],
+        [5102, 'منة الله ممدوح محمود أحمد', 'مستجد'],
+        [5103, 'منه الله حسين إبراهيم حسين', 'مستجد'],
+        [5104, 'منه الله محمد علي حسن', 'مستجد'],
+        [5105, 'منه علي شحات علي النسره', 'مستجد'],
+        [5106, 'منى حمدي بدوي شحاته', 'مستجد'],
+        [5107, 'مي آدم عبد المطلب عبد المجيد', 'مستجد'],
+        [5108, 'مي محمد مصطفى فراج أبو العلا', 'مستجد'],
+        [5109, 'ندى رائد محمود علي', 'مستجد'],
+        [5110, 'ندى فتحي أمين عبد الحليم', 'مستجد'],
+        [5111, 'نهاد محمود حسن عبد الحافظ سيد', 'مستجد'],
+        [5112, 'نور رجب البدري السيد', 'مستجد'],
+        [5113, 'نورهان طارق مصطفى مغربي محمد', 'مستجد'],
+        [5114, 'هبه الله محمود عبد الموجود محمود حامد', 'مستجد'],
+        [5115, 'هدى خالد كمال أبوضيف', 'مستجد'],
+        [5116, 'يارا محمد عبدالودود محمد', 'مستجد'],
+        [5117, 'ياسمين طارق جبريل محمد', 'مستجد'],
+        [5118, 'ياسمين مايز صدقي ويصا', 'مستجد'],
+        [5119, 'يوسف أحمد عبد العظيم محمد زهره', 'مستجد'],
+        [5120, 'يوسف محمد علي محمد', 'مستجد'],
+        [5121, 'يونس أشرف زكي عبدالله أحمد', 'مستجد'],
+        [5122, 'جالا عادل إبراهيم أحمد', 'باقي'],
+        [5123, 'زياد عصام رفاعي السيد محمد', 'باقي'],
+        [5124, 'علي محمد إبراهيم عبد المقصود', 'باقي'],
+        [5125, 'منال حسن بيومي حسن', 'باقي'],
+        // أرقام جلوس إضافية (المستوى الأول - شعبة الرياضيات)
+        [2620, 'منه الله إبراهيم عبد الله عبد السلام المحموده', 'مستجد', 'المستوى الأول • رياضيات'],
+        [2621, 'منه الله عبد الناصر القط نصر', 'مستجد', 'المستوى الأول • رياضيات'],
+        [2622, 'منى محمود حسني محمود', 'مستجد', 'المستوى الأول • رياضيات'],
+        [2623, 'مي عادل زكريا أحمد', 'مستجد', 'المستوى الأول • رياضيات'],
+        [2624, 'نرمين شنودة فارس لبيب', 'مستجد', 'المستوى الأول • رياضيات'],
+        [2625, 'نسرين خالد فاروق أحمد', 'مستجد', 'المستوى الأول • رياضيات'],
+        [2626, 'نسمه رشاد محمد حسن إبراهيم', 'مستجد', 'المستوى الأول • رياضيات'],
+        [2627, 'نورا حماده مجاهد أحمد', 'مستجد', 'المستوى الأول • رياضيات'],
+        [2641, 'أحمد عماد محمد أحمد محمد', 'باقي', 'المستوى الأول • رياضيات'],
+        [2642, 'أحمد محمد شفيق أنور السيد', 'باقي', 'المستوى الأول • رياضيات'],
+        [2643, 'آلاء رشاد تحسين يوسف', 'باقي', 'المستوى الأول • رياضيات'],
+        [2644, 'إيلين خلف نصيف فهمي', 'باقي', 'المستوى الأول • رياضيات'],
+        [2645, 'بشوي بخيت سيدهم شكر الله', 'باقي', 'المستوى الأول • رياضيات'],
+        [2646, 'بهاء محمود فرغل أحمد', 'باقي', 'المستوى الأول • رياضيات'],
+        [2647, 'جميله السيد محمد محمود', 'باقي', 'المستوى الأول • رياضيات'],
+        [2648, 'رحمه عبد اللاه محمد علي', 'باقي', 'المستوى الأول • رياضيات'],
+        [2649, 'زياد عادل حسان حسن', 'باقي', 'المستوى الأول • رياضيات'],
+        [2650, 'فاطمه جمال عارف عبد السلام', 'باقي', 'المستوى الأول • رياضيات'],
+        [2651, 'فرحه حمدان صلاح حمدان', 'باقي', 'المستوى الأول • رياضيات'],
+        [2652, 'محمد بهاء الدين محمد أحمد', 'باقي', 'المستوى الأول • رياضيات'],
+        [2653, 'مروان أيمن فتحي محمد', 'باقي', 'المستوى الأول • رياضيات'],
+        [2654, 'مهرائيل بشاي عبدالمسيح سامي', 'باقي', 'المستوى الأول • رياضيات'],
+        [2655, 'هنا سعد علي إسماعيل حجازي', 'باقي', 'المستوى الأول • رياضيات']
+      ].map(function (item) {
+        return {
+          seat: item[0],
+          name: item[1],
+          status: item[2],
+          level: item[3] || 'الفرقة الثانية • رياضيات',
+          norm: normalizeArabic(item[1] + ' ' + item[0])
+        };
+      });
+
+      /** استرجاع رقم الجلوس المثبت من localStorage */
+      function loadPinnedSeat() {
+        try {
+          const val = localStorage.getItem('study2027_pinned_seat');
+          return val ? parseInt(val, 10) : null;
+        } catch (e) {
+          return null;
+        }
+      }
+
+      /** حفظ أو إزالة رقم الجلوس المثبت في localStorage */
+      function savePinnedSeat(seatNumber) {
+        try {
+          if (seatNumber) {
+            localStorage.setItem('study2027_pinned_seat', String(seatNumber));
+          } else {
+            localStorage.removeItem('study2027_pinned_seat');
+          }
+        } catch (e) {}
+      }
+
+      // =====================================================
+      // 4. حالة التطبيق وعناصر الواجهة (DOM)
+      // =====================================================
+      let activeMainTab = 'courses'; // 'courses' | 'schedule' | 'seats'
+      let activeFilter = 'all';      // 'all' | 'major' | 'edu' | 'elective' | 'favorites'
+      let searchQuery = '';
+      let favorites = loadFavorites();
+      let pinnedSeat = loadPinnedSeat();
+      let seatSearchQuery = '';
+      let showAllSeats = false;
+
+      const tabCourses = document.getElementById('tab-courses');
+      const tabSchedule = document.getElementById('tab-schedule');
+      const tabSeats = document.getElementById('tab-seats');
+      const coursesToolbar = document.getElementById('courses-toolbar');
+      const coursesView = document.getElementById('courses-view');
+      const scheduleView = document.getElementById('schedule-view');
+      const seatsView = document.getElementById('seats-view');
+      const pinnedSeatBox = document.getElementById('pinned-seat-box');
+      const seatSearchInput = document.getElementById('seat-search-input');
+      const clearSeatSearchBtn = document.getElementById('clear-seat-search');
+      const seatsStatusText = document.getElementById('seats-status-text');
+      const seatsResults = document.getElementById('seats-results');
+      const toggleAllSeatsBtn = document.getElementById('toggle-all-seats');
+      const toggleAllSeatsLabel = document.getElementById('toggle-all-seats-label');
+      const scheduleList = document.getElementById('schedule-list');
+      const scheduleEduList = document.getElementById('schedule-edu-list');
+      const gridMajor = document.getElementById('grid-major');
+      const gridEdu = document.getElementById('grid-edu');
+      const sectionMajor = document.getElementById('section-major');
+      const sectionEdu = document.getElementById('section-edu');
+      const emptyState = document.getElementById('empty-state');
+      const emptyTitle = document.getElementById('empty-title');
+      const emptyDesc = document.getElementById('empty-desc');
+      const searchInput = document.getElementById('search-input');
+      const clearSearchBtn = document.getElementById('clear-search');
+      const filterChips = document.querySelectorAll('.filter-chip');
+      const themeToggleBtn = document.getElementById('theme-toggle');
+      const iconSun = document.getElementById('icon-sun');
+      const iconMoon = document.getElementById('icon-moon');
+      const themeLabel = document.getElementById('theme-label');
+      const headerShareBtn = document.getElementById('header-share-btn');
+      const footerShareBtn = document.getElementById('footer-share-btn');
+
+      // عناصر بانر العداد التنازلي
+      const nextExamBanner = document.getElementById('next-exam-banner');
+      const nextExamTitle = document.getElementById('next-exam-title');
+      const nextExamDate = document.getElementById('next-exam-date');
+      const nextExamLink = document.getElementById('next-exam-link');
+      const cdDays = document.getElementById('cd-days');
+      const cdHours = document.getElementById('cd-hours');
+      const cdMins = document.getElementById('cd-mins');
+      const cdSecs = document.getElementById('cd-secs');
+
+      // =====================================================
+      // 5. الوضع الفاتح والداكن
+      // =====================================================
+      function updateThemeUI() {
+        const isDark = document.documentElement.classList.contains('dark');
+        if (isDark) {
+          iconSun.classList.remove('hidden');
+          iconMoon.classList.add('hidden');
+          themeLabel.textContent = 'الوضع الفاتح';
+        } else {
+          iconSun.classList.add('hidden');
+          iconMoon.classList.remove('hidden');
+          themeLabel.textContent = 'الوضع الداكن';
+        }
+      }
+
+      function toggleTheme() {
+        const isDark = document.documentElement.classList.toggle('dark');
+        try {
+          localStorage.setItem('study2027_theme', isDark ? 'dark' : 'light');
+        } catch (e) {}
+        updateThemeUI();
+      }
+
+      // =====================================================
+      // 6. العداد التنازلي الحي للامتحان القادم
+      // =====================================================
+      function updateNextExamBanner() {
+        const now = Date.now();
+        const upcoming = COURSES
+          .filter(function (c) {
+            return c.examISO && new Date(c.examISO).getTime() > now;
+          })
+          .sort(function (a, b) {
+            return new Date(a.examISO).getTime() - new Date(b.examISO).getTime();
+          });
+
+        if (upcoming.length === 0) {
+          nextExamBanner.classList.add('hidden');
+          return;
+        }
+
+        const next = upcoming[0];
+        const diffMs = Math.max(0, new Date(next.examISO).getTime() - now);
+        const totalSecs = Math.floor(diffMs / 1000);
+        const days = Math.floor(totalSecs / 86400);
+        const hours = Math.floor((totalSecs % 86400) / 3600);
+        const mins = Math.floor((totalSecs % 3600) / 60);
+        const secs = totalSecs % 60;
+
+        nextExamTitle.textContent = next.name;
+        nextExamDate.textContent = next.examText;
+        nextExamLink.href = next.url;
+
+        cdDays.textContent = String(days);
+        cdHours.textContent = String(hours);
+        cdMins.textContent = String(mins);
+        cdSecs.textContent = String(secs);
+
+        nextExamBanner.classList.remove('hidden');
+      }
+
+      // =====================================================
+      // 7. بناء بطاقة المادة
+      // =====================================================
+      function createCourseCard(course) {
+        const isFav = favorites.indexOf(course.id) !== -1;
+        const isMajor = course.category === 'major';
+
+        const accentIconBg = isMajor
+          ? 'bg-indigo-50 text-indigo-600 border border-indigo-100 dark:bg-indigo-950/60 dark:text-indigo-400 dark:border-indigo-900/60'
+          : 'bg-emerald-50 text-emerald-700 border border-emerald-100 dark:bg-emerald-950/60 dark:text-emerald-400 dark:border-emerald-900/60';
+
+        const categoryBadgeStyle = isMajor
+          ? 'bg-indigo-100/90 dark:bg-indigo-950/70 text-indigo-800 dark:text-indigo-300 border-indigo-200 dark:border-indigo-800'
+          : 'bg-emerald-100/90 dark:bg-emerald-950/70 text-emerald-800 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800';
+
+        const electiveBadge = course.elective
+          ? '<span class="inline-flex items-center bg-purple-100/90 dark:bg-purple-950/70 text-purple-800 dark:text-purple-300 border border-purple-200 dark:border-purple-800 px-2 py-0.5 rounded-lg text-[11px] font-semibold">اختياري</span>'
+          : '';
+
+        const studyTimeBadge = course.isDanger
+          ? `<span class="inline-flex items-center gap-1 bg-rose-100/90 dark:bg-rose-950/70 text-rose-700 dark:text-rose-300 border border-rose-200 dark:border-rose-800 px-2 py-0.5 rounded-lg text-[11px] font-bold">
+               <svg class="w-3 h-3 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                 <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z" />
+               </svg>
+               <span>${course.studyTime}</span>
+             </span>`
+          : `<span class="inline-flex items-center gap-1 bg-sky-50 dark:bg-sky-950/60 text-sky-700 dark:text-sky-300 border border-sky-200/90 dark:border-sky-800/80 px-2 py-0.5 rounded-lg text-[11px] font-semibold">
+               <svg class="w-3 h-3 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                 <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+               </svg>
+               <span>${course.studyTime}</span>
+             </span>`;
+
+        const openBtnStyle = isMajor
+          ? 'bg-indigo-600 hover:bg-indigo-700 text-white shadow-sm shadow-indigo-600/20'
+          : 'bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm shadow-emerald-600/20';
+
+        const noteBlock = course.note
+          ? `<div class="mt-2.5 flex items-center gap-2 bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800/70 text-amber-900 dark:text-amber-200 px-3 py-2 rounded-xl text-xs font-semibold">
+               <svg class="w-4 h-4 text-amber-600 dark:text-amber-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                 <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+               </svg>
+               <span>${course.note}</span>
+             </div>`
+          : '';
+
+        const card = document.createElement('article');
+        card.className = 'bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 hover:border-indigo-300 dark:hover:border-indigo-700/70 rounded-2xl p-4 shadow-sm hover:shadow-md transition flex flex-col justify-between gap-4';
+
+        card.innerHTML = `
+          <div>
+            <!-- الصف العلوي: الأيقونة والشارات والمفضلة -->
+            <div class="flex items-start justify-between gap-2">
+              <div class="flex items-start gap-3 min-w-0">
+                <div class="w-11 h-11 rounded-xl ${accentIconBg} flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    ${ICONS[course.icon] || ICONS.cube}
+                  </svg>
+                </div>
+                <div class="min-w-0">
+                  <div class="flex flex-wrap items-center gap-1.5 mb-1">
+                    <span class="inline-block border ${categoryBadgeStyle} px-2 py-0.5 rounded-lg text-[11px] font-semibold">
+                      ${course.badgeLabel}
+                    </span>
+                    ${electiveBadge}
+                    ${studyTimeBadge}
+                  </div>
+                  <h3 class="font-display font-extrabold text-base text-slate-900 dark:text-white leading-snug">
+                    ${course.name}
+                  </h3>
+                </div>
+              </div>
+
+              <!-- زر المفضلة -->
+              <button type="button" data-fav-id="${course.id}" aria-label="${isFav ? 'إزالة من المفضلة' : 'إضافة إلى المفضلة'}"
+                      class="fav-btn p-2 rounded-xl transition cursor-pointer shrink-0 ${isFav ? 'text-amber-500 bg-amber-50 dark:bg-amber-950/50' : 'text-slate-400 hover:text-amber-500 hover:bg-slate-100 dark:hover:bg-slate-800'}">
+                <svg class="w-5 h-5" fill="${isFav ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" />
+                </svg>
+              </button>
+            </div>
+
+            <!-- اسم أستاذ المقرر وعدد المحاضرات -->
+            <div class="mt-3 bg-slate-50 dark:bg-slate-800/70 border border-slate-100 dark:border-slate-800 px-3 py-2.5 rounded-xl flex flex-wrap items-center justify-between gap-2">
+              <div class="flex items-center gap-2 min-w-0">
+                <svg class="w-4 h-4 text-indigo-500 dark:text-indigo-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                </svg>
+                <span class="text-xs sm:text-sm font-semibold text-slate-800 dark:text-slate-100">${course.doctor}</span>
+              </div>
+              <span class="inline-flex items-center gap-1 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 px-2.5 py-0.5 rounded-lg text-[11px] font-semibold shrink-0">
+                <svg class="w-3.5 h-3.5 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                </svg>
+                <span>${course.lectures}</span>
+              </span>
+            </div>
+
+            ${noteBlock}
+
+            <!-- موعد الامتحان المختصر -->
+            <div class="mt-3 flex items-center gap-1.5 text-xs text-slate-700 dark:text-slate-200 ${isMajor ? 'bg-indigo-50/70 dark:bg-indigo-950/35 border-indigo-200/70 dark:border-indigo-900/50' : 'bg-emerald-50/70 dark:bg-emerald-950/35 border-emerald-200/70 dark:border-emerald-900/50'} border px-2.5 py-2 rounded-xl font-medium">
+              <svg class="w-3.5 h-3.5 ${isMajor ? 'text-indigo-600 dark:text-indigo-400' : 'text-emerald-600 dark:text-emerald-400'} shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+              <span>${course.examText}</span>
+            </div>
+          </div>
+
+          <!-- أزرار الإجراءات السريعة -->
+          <div class="flex items-center gap-2 pt-2 border-t border-slate-100 dark:border-slate-800">
+            <a href="${course.url}" target="_blank" rel="noopener noreferrer"
+               class="flex-1 inline-flex items-center justify-center gap-2 ${openBtnStyle} font-display font-bold py-2.5 px-3 rounded-xl text-xs sm:text-sm transition active:scale-[0.98]">
+              <span>فتح المجلد</span>
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+              </svg>
+            </a>
+            <button type="button" data-copy-url="${course.url}" title="نسخ رابط المادة"
+                    class="copy-btn inline-flex items-center justify-center gap-1.5 bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 font-semibold py-2.5 px-3 rounded-xl text-xs transition cursor-pointer shrink-0">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+              </svg>
+              <span>نسخ</span>
+            </button>
+          </div>
+        `;
+
+        return card;
+      }
+
+      // =====================================================
+      // 8. بناء تبويب جدول الامتحانات (Timeline)
+      // =====================================================
+      function renderSchedule() {
+        const now = Date.now();
+        const majorCourses = COURSES
+          .filter(function (c) { return c.category === 'major'; })
+          .sort(function (a, b) {
+            return new Date(a.examISO).getTime() - new Date(b.examISO).getTime();
+          });
+
+        const eduCourses = COURSES
+          .filter(function (c) { return c.category === 'edu'; })
+          .sort(function (a, b) {
+            return new Date(a.examISO).getTime() - new Date(b.examISO).getTime();
+          });
+
+        // تحديد أول امتحان قادم لتمييزه بشارة خاصة
+        let nextExamId = null;
+        for (let i = 0; i < majorCourses.length; i++) {
+          if (new Date(majorCourses[i].examISO).getTime() > now) {
+            nextExamId = majorCourses[i].id;
+            break;
+          }
+        }
+
+        scheduleList.innerHTML = '';
+
+        majorCourses.forEach(function (course, index) {
+          const examTime = new Date(course.examISO).getTime();
+          const isPast = examTime <= now;
+          const isNext = course.id === nextExamId;
+
+          // شارة الفاصل الزمني الفعلي بين الامتحان الحالي والسابق
+          if (index > 0) {
+            const prevDate = new Date(majorCourses[index - 1].examISO);
+            const currDate = new Date(course.examISO);
+            const prevDayStart = new Date(prevDate.getFullYear(), prevDate.getMonth(), prevDate.getDate()).getTime();
+            const currDayStart = new Date(currDate.getFullYear(), currDate.getMonth(), currDate.getDate()).getTime();
+            const diffDays = Math.round((currDayStart - prevDayStart) / 86400000);
+
+            const gapEl = document.createElement('div');
+            gapEl.className = 'flex items-center gap-3 px-3';
+            gapEl.innerHTML = `
+              <div class="w-0.5 h-5 bg-indigo-200 dark:bg-indigo-900/70 mr-4"></div>
+              <span class="text-[11px] font-semibold text-indigo-700 dark:text-indigo-300 bg-indigo-50 dark:bg-indigo-950/60 border border-indigo-200/80 dark:border-indigo-900 px-2.5 py-0.5 rounded-full">
+                ${formatDaysGap(diffDays)}
+              </span>
+            `;
+            scheduleList.appendChild(gapEl);
+          }
+
+          // تحديد حالة الامتحان
+          let statusBadge = '';
+          if (isPast) {
+            statusBadge = '<span class="bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 px-2.5 py-0.5 rounded-lg text-[11px] font-semibold">انتهى</span>';
+          } else if (isNext) {
+            statusBadge = '<span class="bg-indigo-100 dark:bg-indigo-950/70 text-indigo-800 dark:text-indigo-300 border border-indigo-300 dark:border-indigo-700 px-2.5 py-0.5 rounded-lg text-[11px] font-bold">الامتحان القادم</span>';
+          } else {
+            const daysLeft = Math.ceil((examTime - now) / 86400000);
+            statusBadge = '<span class="bg-blue-50 dark:bg-blue-950/60 text-blue-800 dark:text-blue-300 px-2.5 py-0.5 rounded-lg text-[11px] font-semibold">بعد ' + daysLeft + ' يوم</span>';
+          }
+
+          const row = document.createElement('div');
+          row.className = 'bg-white dark:bg-slate-900 border ' +
+            (isNext
+              ? 'border-indigo-400 dark:border-indigo-500 ring-2 ring-indigo-500/15'
+              : 'border-slate-200/90 dark:border-slate-800') +
+            ' rounded-2xl p-4 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3 transition ' +
+            (isPast ? 'opacity-70' : '');
+
+          const scheduleStudyBadge = course.isDanger
+            ? '<span class="bg-rose-100/90 dark:bg-rose-950/70 text-rose-700 dark:text-rose-300 border border-rose-200 dark:border-rose-800 px-2 py-0.5 rounded-lg text-[11px] font-bold">' + course.studyTime + '</span>'
+            : '<span class="bg-sky-50 dark:bg-sky-950/60 text-sky-700 dark:text-sky-300 border border-sky-200/80 dark:border-sky-800 px-2 py-0.5 rounded-lg text-[11px] font-semibold">' + course.studyTime + '</span>';
+
+          row.innerHTML = `
+            <div class="flex items-start gap-3 min-w-0">
+              <div class="w-9 h-9 rounded-xl font-display ${isNext ? 'bg-indigo-600 text-white shadow-sm shadow-indigo-600/25' : 'bg-indigo-50 dark:bg-indigo-950/70 text-indigo-700 dark:text-indigo-300'} flex items-center justify-center font-extrabold text-sm shrink-0">
+                ${index + 1}
+              </div>
+              <div class="min-w-0">
+                <div class="flex flex-wrap items-center gap-2">
+                  <h3 class="font-display font-extrabold text-sm sm:text-base text-slate-900 dark:text-white">${course.name}</h3>
+                  ${statusBadge}
+                  ${scheduleStudyBadge}
+                </div>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mt-1 font-medium">
+                  ${course.doctor} • ${course.lectures}
+                </p>
+                <div class="flex flex-wrap items-center gap-2 mt-2 text-xs font-semibold text-indigo-800 dark:text-indigo-300">
+                  <span class="inline-flex items-center gap-1 bg-indigo-50 dark:bg-indigo-950/60 px-2.5 py-1 rounded-lg">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                    </svg>
+                    ${course.examDateShort}
+                  </span>
+                  <span class="inline-flex items-center gap-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 px-2.5 py-1 rounded-lg">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    ${course.examTimeShort}
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <a href="${course.url}" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-1.5 bg-indigo-600 hover:bg-indigo-700 text-white font-display font-bold px-4 py-2.5 rounded-xl text-xs sm:text-sm transition shrink-0 shadow-sm shadow-indigo-600/20">
+              <span>فتح المجلد</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+              </svg>
+            </a>
+          `;
+
+          scheduleList.appendChild(row);
+        });
+
+        // قائمة المواد التربوية في تبويب الجدول بالتواريخ والأوقات الدقيقة
+        scheduleEduList.innerHTML = '';
+        eduCourses.forEach(function (course) {
+          const el = document.createElement('a');
+          el.href = course.url;
+          el.target = '_blank';
+          el.rel = 'noopener noreferrer';
+          el.className = 'flex items-center justify-between gap-2 bg-white dark:bg-slate-900 border border-emerald-200/80 dark:border-emerald-900/60 hover:border-emerald-400 rounded-xl p-3.5 transition';
+          el.innerHTML = `
+            <div class="min-w-0">
+              <div class="flex flex-wrap items-center gap-1.5">
+                <span class="font-display font-extrabold text-xs sm:text-sm text-slate-900 dark:text-white">${course.name}</span>
+                ${course.elective ? '<span class="bg-purple-100 dark:bg-purple-950/70 text-purple-800 dark:text-purple-300 px-1.5 py-0.5 rounded text-[10px] font-semibold">اختياري</span>' : ''}
+                <span class="bg-sky-50 dark:bg-sky-950/60 text-sky-700 dark:text-sky-300 border border-sky-200/80 dark:border-sky-800 px-1.5 py-0.5 rounded text-[10px] font-semibold">${course.studyTime}</span>
+              </div>
+              <p class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 mt-1 leading-relaxed">${course.doctor} • ${course.lectures}</p>
+              <div class="flex flex-wrap items-center gap-1.5 mt-2 text-[11px] font-semibold text-emerald-800 dark:text-emerald-300">
+                <span class="inline-flex items-center gap-1 bg-emerald-50 dark:bg-emerald-950/60 px-2 py-0.5 rounded-lg">
+                  <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                  </svg>
+                  ${course.examDateShort}
+                </span>
+                <span class="inline-flex items-center gap-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 px-2 py-0.5 rounded-lg">
+                  <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                  ${course.examTimeShort}
+                </span>
+              </div>
+            </div>
+            <svg class="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+            </svg>
+          `;
+          scheduleEduList.appendChild(el);
+        });
+      }
+
+      // =====================================================
+      // 8.5 بناء تبويب أرقام الجلوس والبطاقة المثبتة
+      // =====================================================
+      function renderPinnedSeat() {
+        const student = pinnedSeat
+          ? SEATS_DATA.find(function (s) { return s.seat === pinnedSeat; })
+          : null;
+
+        if (!student) {
+          pinnedSeatBox.classList.add('hidden');
+          pinnedSeatBox.innerHTML = '';
+          return;
+        }
+
+        pinnedSeatBox.classList.remove('hidden');
+        pinnedSeatBox.innerHTML = `
+          <div class="bg-gradient-to-l from-indigo-700 via-indigo-600 to-blue-600 text-white rounded-2xl p-4 sm:p-5 shadow-md border border-indigo-400/30">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div class="flex items-center gap-3.5 min-w-0">
+                <div class="bg-white/15 border border-white/25 rounded-2xl px-4 py-2.5 text-center shrink-0">
+                  <span class="block text-[10px] font-semibold text-indigo-100">رقم الجلوس</span>
+                  <span class="font-display font-extrabold text-2xl sm:text-3xl tabular-nums tracking-tight">${student.seat}</span>
+                </div>
+                <div class="min-w-0">
+                  <div class="flex flex-wrap items-center gap-1.5 mb-1">
+                    <span class="inline-flex items-center gap-1 bg-amber-300/20 text-amber-200 border border-amber-300/40 px-2 py-0.5 rounded-lg text-[11px] font-bold">
+                      بطاقتك المثبتة
+                    </span>
+                    <span class="bg-white/15 text-indigo-50 px-2 py-0.5 rounded-lg text-[11px] font-semibold">
+                      ${student.status}
+                    </span>
+                    <span class="bg-white/15 text-indigo-50 px-2 py-0.5 rounded-lg text-[11px] font-semibold">
+                      ${student.level}
+                    </span>
+                  </div>
+                  <h3 class="font-display font-extrabold text-base sm:text-lg leading-snug">
+                    ${student.name}
+                  </h3>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 shrink-0">
+                <button type="button" data-copy-seat="${student.seat}"
+                        class="copy-seat-btn flex-1 sm:flex-none inline-flex items-center justify-center gap-1.5 bg-white text-indigo-800 hover:bg-indigo-50 font-display font-bold px-3.5 py-2.5 rounded-xl text-xs transition cursor-pointer shadow-sm">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                  </svg>
+                  <span>نسخ الرقم</span>
+                </button>
+                <button type="button" data-unpin-seat="true"
+                        class="unpin-seat-btn inline-flex items-center justify-center gap-1 bg-white/15 hover:bg-white/25 border border-white/25 text-white font-semibold px-3 py-2.5 rounded-xl text-xs transition cursor-pointer">
+                  <span>إلغاء التثبيت</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      function renderSeats() {
+        renderPinnedSeat();
+
+        const q = normalizeArabic(seatSearchQuery);
+        toggleAllSeatsLabel.textContent = showAllSeats ? 'إخفاء الكشف الكامل' : 'عرض الكشف كاملًا';
+
+        if (!q && !showAllSeats) {
+          seatsStatusText.textContent = 'اكتب اسمك (ثنائي أو ثلاثي) أو رقم جلوسك للوصول الفوري، ويمكنك تثبيت بطاقتك على جهازك.';
+          seatsResults.innerHTML = `
+            <div class="text-center py-10 px-4 bg-white dark:bg-slate-900 border border-dashed border-slate-300 dark:border-slate-700 rounded-2xl">
+              <div class="w-12 h-12 mx-auto mb-3 rounded-2xl bg-indigo-50 dark:bg-indigo-950/60 flex items-center justify-center text-indigo-600 dark:text-indigo-400">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" />
+                </svg>
+              </div>
+              <h3 class="font-display font-bold text-slate-800 dark:text-slate-100 mb-1">ابحث عن رقم جلوسك</h3>
+              <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">ابدأ بكتابة أول حرفين من اسمك أو رقم الجلوس في خانة البحث أعلاه.</p>
+            </div>
+          `;
+          return;
+        }
+
+        const tokens = q ? q.split(' ').filter(Boolean) : [];
+        const matches = tokens.length === 0
+          ? SEATS_DATA
+          : SEATS_DATA.filter(function (student) {
+              return tokens.every(function (token) {
+                return student.norm.indexOf(token) !== -1;
+              });
+            });
+
+        if (q) {
+          seatsStatusText.textContent = matches.length === 0
+            ? 'لا توجد نتائج مطابقة لهذا البحث.'
+            : 'نتائج البحث المطابقة: ' + matches.length;
+        } else {
+          seatsStatusText.textContent = 'عرض كشف أرقام الجلوس بالكامل (مرتبًا حسب رقم الجلوس).';
+        }
+
+        if (matches.length === 0) {
+          seatsResults.innerHTML = `
+            <div class="text-center py-10 px-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl">
+              <h3 class="font-display font-bold text-slate-800 dark:text-slate-100 mb-1">لم يتم العثور على الاسم</h3>
+              <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">تأكد من كتابة الاسم بشكل صحيح أو ابحث بالاسم الأول فقط أو رقم الجلوس.</p>
+            </div>
+          `;
+          return;
+        }
+
+        const fragment = document.createDocumentFragment();
+        matches.forEach(function (student) {
+          const isPinned = pinnedSeat === student.seat;
+          const statusStyle = student.status === 'باقي'
+            ? 'bg-amber-100/90 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 border-amber-200 dark:border-amber-800'
+            : 'bg-emerald-100/90 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800';
+
+          const card = document.createElement('div');
+          card.className = 'bg-white dark:bg-slate-900 border ' +
+            (isPinned
+              ? 'border-indigo-400 dark:border-indigo-500 ring-2 ring-indigo-500/15'
+              : 'border-slate-200/90 dark:border-slate-800') +
+            ' rounded-2xl p-4 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3 transition';
+
+          card.innerHTML = `
+            <div class="flex items-center gap-3.5 min-w-0">
+              <div class="bg-indigo-50 dark:bg-indigo-950/70 border border-indigo-200/80 dark:border-indigo-800/80 text-indigo-700 dark:text-indigo-300 rounded-xl px-3.5 py-2 text-center shrink-0 min-w-[82px]">
+                <span class="block text-[10px] font-semibold text-indigo-500 dark:text-indigo-400">رقم الجلوس</span>
+                <span class="font-display font-extrabold text-lg sm:text-xl tabular-nums">${student.seat}</span>
+              </div>
+              <div class="min-w-0">
+                <h3 class="font-display font-extrabold text-sm sm:text-base text-slate-900 dark:text-white leading-snug">
+                  ${student.name}
+                </h3>
+                <div class="flex flex-wrap items-center gap-1.5 mt-1.5">
+                  <span class="inline-block border ${statusStyle} px-2 py-0.5 rounded-lg text-[11px] font-semibold">
+                    ${student.status}
+                  </span>
+                  <span class="text-[11px] text-slate-500 dark:text-slate-400 font-medium">
+                    ${student.level}
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-2 shrink-0 pt-2 sm:pt-0 border-t sm:border-t-0 border-slate-100 dark:border-slate-800">
+              <button type="button" data-pin-seat="${student.seat}"
+                      class="pin-seat-btn flex-1 sm:flex-none inline-flex items-center justify-center gap-1.5 ${isPinned ? 'bg-indigo-600 text-white' : 'bg-indigo-50 hover:bg-indigo-100 dark:bg-indigo-950/60 dark:hover:bg-indigo-900/60 text-indigo-700 dark:text-indigo-300'} font-display font-bold px-3.5 py-2 rounded-xl text-xs transition cursor-pointer">
+                <svg class="w-4 h-4" fill="${isPinned ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z" />
+                </svg>
+                <span>${isPinned ? 'بطاقتي المثبتة' : 'تثبيت كرقمي'}</span>
+              </button>
+              <button type="button" data-copy-seat="${student.seat}"
+                      class="copy-seat-btn inline-flex items-center justify-center gap-1.5 bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 font-semibold px-3 py-2 rounded-xl text-xs transition cursor-pointer">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+                <span>نسخ</span>
+              </button>
+            </div>
+          `;
+          fragment.appendChild(card);
+        });
+
+        seatsResults.innerHTML = '';
+        seatsResults.appendChild(fragment);
+      }
+
+      // =====================================================
+      // 9. تحديث مظهر التبويبات والفلاتر وعرض البطاقات
+      // =====================================================
+      function updateControlsUI() {
+        const isCourses = activeMainTab === 'courses';
+        const isSchedule = activeMainTab === 'schedule';
+        const isSeats = activeMainTab === 'seats';
+
+        const activeTabCls = 'flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 py-2 sm:py-2.5 px-1.5 sm:px-4 rounded-xl text-[11px] sm:text-sm font-display font-bold sm:font-extrabold leading-tight text-center transition cursor-pointer bg-white dark:bg-slate-800 text-indigo-700 dark:text-indigo-400 shadow-sm';
+        const idleTabCls = 'flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 py-2 sm:py-2.5 px-1.5 sm:px-4 rounded-xl text-[11px] sm:text-sm font-display font-bold sm:font-extrabold leading-tight text-center transition cursor-pointer text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white';
+
+        tabCourses.setAttribute('aria-selected', String(isCourses));
+        tabSchedule.setAttribute('aria-selected', String(isSchedule));
+        tabSeats.setAttribute('aria-selected', String(isSeats));
+
+        tabCourses.className = isCourses ? activeTabCls : idleTabCls;
+        tabSchedule.className = isSchedule ? activeTabCls : idleTabCls;
+        tabSeats.className = isSeats ? activeTabCls : idleTabCls;
+
+        coursesToolbar.classList.toggle('hidden', !isCourses);
+        coursesView.classList.toggle('hidden', !isCourses);
+        scheduleView.classList.toggle('hidden', !isSchedule);
+        seatsView.classList.toggle('hidden', !isSeats);
+
+        filterChips.forEach(function (chip) {
+          const isActive = chip.getAttribute('data-filter') === activeFilter;
+          if (isActive) {
+            chip.classList.add('bg-indigo-600', 'text-white', 'shadow-sm', 'shadow-indigo-600/20');
+            chip.classList.remove('bg-slate-100', 'dark:bg-slate-800', 'text-slate-700', 'dark:text-slate-200', 'hover:bg-slate-200/70', 'dark:hover:bg-slate-700');
+          } else {
+            chip.classList.remove('bg-indigo-600', 'text-white', 'shadow-sm', 'shadow-indigo-600/20');
+            chip.classList.add('bg-slate-100', 'dark:bg-slate-800', 'text-slate-700', 'dark:text-slate-200', 'hover:bg-slate-200/70', 'dark:hover:bg-slate-700');
+          }
+        });
+      }
+
+      /** عرض المحتوى وفق التبويب والبحث والفلتر النشط */
+      function renderCourses() {
+        updateControlsUI();
+
+        if (activeMainTab === 'schedule') {
+          emptyState.classList.add('hidden');
+          renderSchedule();
+          return;
+        }
+
+        if (activeMainTab === 'seats') {
+          emptyState.classList.add('hidden');
+          renderSeats();
+          return;
+        }
+
+        const q = normalizeArabic(searchQuery);
+        const filtered = COURSES.filter(function (course) {
+          if (activeFilter === 'major' && course.category !== 'major') return false;
+          if (activeFilter === 'edu' && course.category !== 'edu') return false;
+          if (activeFilter === 'elective' && !course.elective) return false;
+          if (activeFilter === 'favorites' && favorites.indexOf(course.id) === -1) return false;
+
+          if (q) {
+            const haystack = normalizeArabic(
+              course.name + ' ' + course.doctor + ' ' + course.note + ' ' + course.badgeLabel
+            );
+            return haystack.indexOf(q) !== -1;
+          }
+          return true;
+        });
+
+        const majorItems = filtered.filter(function (c) { return c.category === 'major'; });
+        const eduItems = filtered.filter(function (c) { return c.category === 'edu'; });
+
+        gridMajor.innerHTML = '';
+        gridEdu.innerHTML = '';
+
+        majorItems.forEach(function (c) {
+          gridMajor.appendChild(createCourseCard(c));
+        });
+
+        eduItems.forEach(function (c) {
+          gridEdu.appendChild(createCourseCard(c));
+        });
+
+        sectionMajor.classList.toggle('hidden', majorItems.length === 0);
+        sectionEdu.classList.toggle('hidden', eduItems.length === 0);
+
+        const isEmpty = filtered.length === 0;
+        emptyState.classList.toggle('hidden', !isEmpty);
+        if (isEmpty) {
+          if (activeFilter === 'favorites' && !q) {
+            emptyTitle.textContent = 'قائمة المفضلة فارغة حاليًا';
+            emptyDesc.textContent = 'اضغط على أيقونة النجمة بجانب أي مادة لتثبيتها هنا للوصول السريع.';
+          } else {
+            emptyTitle.textContent = 'لا توجد نتائج مطابقة';
+            emptyDesc.textContent = 'جرّب البحث بكلمة أخرى أو اختر «الكل».';
+          }
+        }
+      }
+
+      // =====================================================
+      // 10. رسالة المشاركة وربط الأحداث
+      // =====================================================
+      const SITE_URL = 'https://materialsamryadah27.wuaze.com';
+      const SHARE_MESSAGE =
+        '📚 *ماتريل تانيه (الترم الأول) | 2027*\n' +
+        'الفرقة الثانية — شعبة الرياضيات | كلية التربية - جامعة سوهاج\n\n' +
+        '🌐 رابط الموقع (الفهرس + جدول الامتحانات + أرقام الجلوس والعداد التنازلي):\n' +
+        SITE_URL + '\n\n' +
+        'بالتوفيق للجميع في الامتحانات';
+
+      /** مشاركة رابط الموقع عبر نافذة المشاركة الأصلية على الموبايل مع بديل النسخ التلقائي */
+      function handleShare() {
+        if (navigator.share) {
+          navigator.share({
+            title: 'ماتريل تانية (الترم الأول) | 2027',
+            text: '📚 ماتريل تانيه (الترم الأول) | 2027 — الفرقة الثانية شعبة الرياضيات (كلية التربية - جامعة سوهاج)\nفهرس المواد وجدول الامتحانات وأرقام الجلوس والعداد التنازلي:',
+            url: SITE_URL
+          }).catch(function (err) {
+            if (!err || err.name !== 'AbortError') {
+              copyText(SHARE_MESSAGE, 'تم نسخ رابط ورسالة المشاركة');
+            }
+          });
+        } else {
+          copyText(SHARE_MESSAGE, 'تم نسخ رابط ورسالة المشاركة');
+        }
+      }
+
+      /** نسخ رسالة المشاركة الجاهزة مع رابط الموقع مباشرة */
+      function handleCopyShare() {
+        copyText(SHARE_MESSAGE, 'تم نسخ رابط ورسالة المشاركة');
+      }
+
+      // التبديل بين التبويبات الرئيسية
+      tabCourses.addEventListener('click', function () {
+        activeMainTab = 'courses';
+        renderCourses();
+      });
+
+      tabSchedule.addEventListener('click', function () {
+        activeMainTab = 'schedule';
+        renderCourses();
+      });
+
+      tabSeats.addEventListener('click', function () {
+        activeMainTab = 'seats';
+        renderCourses();
+      });
+
+      // البحث الفوري في فهرس المواد
+      searchInput.addEventListener('input', function (e) {
+        searchQuery = e.target.value || '';
+        clearSearchBtn.classList.toggle('hidden', searchQuery.length === 0);
+        renderCourses();
+      });
+
+      clearSearchBtn.addEventListener('click', function () {
+        searchQuery = '';
+        searchInput.value = '';
+        clearSearchBtn.classList.add('hidden');
+        searchInput.focus();
+        renderCourses();
+      });
+
+      // أزرار التصفية السريعة (الكل / التخصص / التربوي / الاختياري / المفضلة)
+      filterChips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          activeFilter = chip.getAttribute('data-filter') || 'all';
+          renderCourses();
+        });
+      });
+
+      // تفويض الأحداث داخل بطاقات المواد (المفضلة + نسخ رابط المادة)
+      coursesView.addEventListener('click', function (e) {
+        const favBtn = e.target.closest('.fav-btn');
+        if (favBtn) {
+          const id = favBtn.getAttribute('data-fav-id');
+          if (!id) return;
+          const idx = favorites.indexOf(id);
+          if (idx === -1) {
+            favorites.push(id);
+            showToast('تمت الإضافة إلى المفضلة');
+          } else {
+            favorites.splice(idx, 1);
+            showToast('تمت الإزالة من المفضلة');
+          }
+          saveFavorites(favorites);
+          renderCourses();
+          return;
+        }
+
+        const copyBtn = e.target.closest('.copy-btn');
+        if (copyBtn) {
+          const url = copyBtn.getAttribute('data-copy-url');
+          if (url) {
+            copyText(url, 'تم نسخ رابط المجلد');
+          }
+        }
+      });
+
+      // البحث الفوري في أرقام الجلوس
+      seatSearchInput.addEventListener('input', function (e) {
+        seatSearchQuery = e.target.value || '';
+        clearSeatSearchBtn.classList.toggle('hidden', seatSearchQuery.length === 0);
+        renderSeats();
+      });
+
+      clearSeatSearchBtn.addEventListener('click', function () {
+        seatSearchQuery = '';
+        seatSearchInput.value = '';
+        clearSeatSearchBtn.classList.add('hidden');
+        seatSearchInput.focus();
+        renderSeats();
+      });
+
+      toggleAllSeatsBtn.addEventListener('click', function () {
+        showAllSeats = !showAllSeats;
+        renderSeats();
+      });
+
+      // تفويض الأحداث داخل تبويب أرقام الجلوس (التثبيت / إلغاء التثبيت / النسخ)
+      seatsView.addEventListener('click', function (e) {
+        const pinBtn = e.target.closest('.pin-seat-btn');
+        if (pinBtn) {
+          const seatNum = parseInt(pinBtn.getAttribute('data-pin-seat'), 10);
+          if (!seatNum) return;
+          if (pinnedSeat === seatNum) {
+            pinnedSeat = null;
+            savePinnedSeat(null);
+            showToast('تم إلغاء تثبيت رقم الجلوس');
+          } else {
+            pinnedSeat = seatNum;
+            savePinnedSeat(seatNum);
+            showToast('تم تثبيت رقم جلوسك على جهازك');
+          }
+          renderSeats();
+          return;
+        }
+
+        const unpinBtn = e.target.closest('.unpin-seat-btn');
+        if (unpinBtn) {
+          pinnedSeat = null;
+          savePinnedSeat(null);
+          showToast('تم إلغاء تثبيت رقم الجلوس');
+          renderSeats();
+          return;
+        }
+
+        const copySeatBtn = e.target.closest('.copy-seat-btn');
+        if (copySeatBtn) {
+          const seatNum = parseInt(copySeatBtn.getAttribute('data-copy-seat'), 10);
+          const student = SEATS_DATA.find(function (s) { return s.seat === seatNum; });
+          if (student) {
+            copyText(
+              'الاسم: ' + student.name + '\nرقم الجلوس: ' + student.seat,
+              'تم نسخ الاسم ورقم الجلوس'
+            );
+          }
+        }
+      });
+
+      // أزرار الوضع الداكن والمشاركة
+      themeToggleBtn.addEventListener('click', toggleTheme);
+      headerShareBtn.addEventListener('click', handleShare);
+      footerShareBtn.addEventListener('click', handleCopyShare);
+
+      // =====================================================
+      // 11. ميزة زر «طمّنّي» (جرعات تشجيع فكاهية للدفعة)
+      // =====================================================
+      const REASSURE_MESSAGES = [
+        { tag: 'حكمة رياضيات', text: 'المعادلات التفاضلية بتتحل بالتكامل، ولو قفلت معاك خالص بتتحل بالدعاء.. افتح أول محاضرة بس وهتلاقيها مشيت!' },
+        { tag: 'تنبيه مهم', text: 'افتكر دايمًا إن في حسبان 3 الثابت +C ممكن ينقذ نص درجة.. والهدوء في اللجنة بينقذ المادة كلها.' },
+        { tag: 'جرعة تشجيع', text: 'جبر خطي 5 محاضرات بس.. يعني لو قعدت قعدة محترمة بضمير، هتعمل إنجاز وتقفلها في يوم!' },
+        { tag: 'جرعة ثقة', text: 'أنت واصل لحد تانية تربية رياضيات.. يعني عدّيت من أصعب بكتير، هتيجي على شوية تكاملات ومصفوفات وتقف؟!' },
+        { tag: 'اتزان نفسي', text: 'في الاستاتيكا أي جسم متزن مجموع القوى عليه بصفر.. حاول بس تحافظ على اتزانك النفسي لحد آخر امتحان.' },
+        { tag: 'نصيحة سريعة', text: 'الرياضيات الحيوية 6 محاضرات بس، خفيفة وبتلم درجات.. متسيبهاش لليلة الامتحان عشان تضحك وأنت خارج من اللجنة.' },
+        { tag: 'زاوية تانية', text: 'الهندسة الفراغية بتقولك: لو المسألة مش واضحة في 2D، غيّر زاوية نظرك وشوفها في 3D.. ونفس الكلام على المذاكرة!' },
+        { tag: 'احتمالات مؤكدة', text: 'من قوانين الإحصاء: احتمال إنك تجيب تقدير عالي بيزيد طرديًا كل ما تقفل السوشيال ميديا نص ساعة وتفتح المحاضرة.' },
+        { tag: 'خطة ذكية', text: 'مواد التربوي من 10 لـ 17 يناير.. يعني بعد ما تخلص التخصص هتتنفس وتلمّهم برواقة، ركّز بس في اللي جاي دلوقتي.' },
+        { tag: 'طبطبة علمية', text: 'لو حاسس إنك ناسي كل حاجة، ده إحساس طبيعي 100% قبل الامتحان.. أول ما تمسك الورقة المخ بيفتح الأرشيف لوحده.' },
+        { tag: 'نور في آخر النفق', text: 'شد حيلك، أيام بسيطة وهترجع تنام براحتك من غير ما تحلم بتكامل ثلاثي ولا معادلة تفاضلية من الرتبة التانية.' },
+        { tag: 'خطوة بخطوة', text: 'مش مطلوب منك تبقى أينشتاين النهاردة.. مطلوب بس تذاكر محاضرة واحدة بتركيز، والباقي بيجرّ بعضه.' },
+        { tag: 'تذكير عملي', text: 'الآلة الحاسبة بتاعتك شريكة كفاح.. اطمن على بطاريتها قبل اللجنة عشان ما تخونكش في وسط مسألة الإحصاء.' },
+        { tag: 'خبرة امتحانات', text: 'السؤال اللي بتقول في سرك «مستحيل ييجي ده».. اقرأه ولو سريعًا عشان القاعدة معروفة ودايمًا بييجي!' },
+        { tag: 'ابدأ دلوقتي', text: 'أصعب خطوة في المذاكرة هي أول 5 دقايق.. افتح الـ PDF وخد نفس عميق، والباقي هيمشي أسهل مما تتخيل.' },
+        { tag: 'رفيق المذاكرة', text: 'كوباية الشاي أو القهوة مش هتذاكرلك، بس على الأقل هتخلي المعادلات التفاضلية شكلها ألطف شوية.' },
+        { tag: 'فخ الرياضيات', text: 'لو وقفت قدام مسألة 10 دقايق وما اتحلتش، سيبها 5 دقايق وارجعلها.. أحيانًا الحل بيبقى في إشارة سالب مستخبية!' },
+        { tag: 'روح الدفعة', text: 'افتكر إن الدفعة كلها في نفس القارب.. اللي بيفرق بس مين بيبدأ يجدّف بدري بدل ما يستنى ليلة الامتحان.' },
+        { tag: 'طبطبة صادقة', text: 'ربنا ما بيضيعش تعب حد أبدًا، حتى المحاضرة اللي قرأتها وأنت نص نايم هتفتكر منها اللي ينفعك في اللجنة.' },
+        { tag: 'دعوة حلوة', text: 'خد نفس عميق، صلّي على النبي، واختار مادة واحدة تبدأ بيها دلوقتي.. أنت قدّها وبزيادة!' }
+      ];
+
+      const reassureFab = document.getElementById('reassure-fab');
+      const reassureModal = document.getElementById('reassure-modal');
+      const reassureClose = document.getElementById('reassure-close');
+      const reassureTag = document.getElementById('reassure-tag');
+      const reassureText = document.getElementById('reassure-text');
+      const reassureNext = document.getElementById('reassure-next');
+      const reassureCopy = document.getElementById('reassure-copy');
+      const reassureCounter = document.getElementById('reassure-counter');
+
+      let reassureDeck = [];
+      let lastReassureIdx = -1;
+      let reassureCount = 0;
+      let currentReassureMsg = '';
+
+      /** خلط الرسائل لضمان عدم تكرار نفس الرسالة مرتين متتاليتين */
+      function pickNextReassure() {
+        if (reassureDeck.length === 0) {
+          reassureDeck = REASSURE_MESSAGES.map(function (_, i) { return i; });
+          for (let i = reassureDeck.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            const tmp = reassureDeck[i];
+            reassureDeck[i] = reassureDeck[j];
+            reassureDeck[j] = tmp;
+          }
+          if (reassureDeck.length > 1 && reassureDeck[reassureDeck.length - 1] === lastReassureIdx) {
+            const swap = reassureDeck[0];
+            reassureDeck[0] = reassureDeck[reassureDeck.length - 1];
+            reassureDeck[reassureDeck.length - 1] = swap;
+          }
+        }
+        const idx = reassureDeck.pop();
+        lastReassureIdx = idx;
+        return REASSURE_MESSAGES[idx];
+      }
+
+      /** عرض رسالة طمأنة جديدة داخل النافذة */
+      function showNextReassure() {
+        const item = pickNextReassure();
+        reassureCount += 1;
+        currentReassureMsg = item.text;
+
+        reassureText.classList.add('opacity-0');
+        setTimeout(function () {
+          reassureTag.textContent = item.tag;
+          reassureText.textContent = item.text;
+          reassureCounter.textContent = 'جرعة #' + reassureCount;
+          reassureText.classList.remove('opacity-0');
+        }, 120);
+      }
+
+      function openReassureModal() {
+        reassureModal.classList.remove('hidden');
+        document.body.classList.add('overflow-hidden');
+        showNextReassure();
+      }
+
+      function closeReassureModal() {
+        reassureModal.classList.add('hidden');
+        document.body.classList.remove('overflow-hidden');
+      }
+
+      reassureFab.addEventListener('click', openReassureModal);
+      reassureClose.addEventListener('click', closeReassureModal);
+      reassureNext.addEventListener('click', showNextReassure);
+      reassureCopy.addEventListener('click', function () {
+        if (currentReassureMsg) {
+          copyText(currentReassureMsg, 'تم نسخ رسالة الطمأنة');
+        }
+      });
+
+      reassureModal.addEventListener('click', function (e) {
+        if (e.target === reassureModal) {
+          closeReassureModal();
+        }
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && !reassureModal.classList.contains('hidden')) {
+          closeReassureModal();
+        }
+      });
+
+      // التشغيل الأولي عند تحميل الصفحة
+      updateThemeUI();
+      updateNextExamBanner();
+      renderCourses();
+
+      // تحديث العداد التنازلي كل ثانية
+      setInterval(updateNextExamBanner, 1000);
+    })();
+  </script>
+</body>
+</html>
