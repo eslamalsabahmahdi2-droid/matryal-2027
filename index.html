@@ -72,6 +72,42 @@
 </head>
 <body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased leading-relaxed min-h-screen flex flex-col selection:bg-indigo-500 selection:text-white">
 
+  <!-- البانر الذكي العلوي للامتحان القادم مع العداد التنازلي الحي بالثانية -->
+  <div id="next-exam-banner" class="hidden bg-gradient-to-l from-indigo-700 via-indigo-600 to-blue-600 text-white border-b border-indigo-400/30">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+      <div class="flex items-start sm:items-center gap-3 min-w-0">
+        <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-white/15 border border-white/15 shrink-0 mt-0.5 sm:mt-0">
+          <svg class="w-5 h-5 text-amber-300" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6l4 2m6-2a10 10 0 11-20 0 10 10 0 0120 0z" />
+          </svg>
+        </span>
+        <div class="min-w-0">
+          <div class="flex flex-wrap items-center gap-1.5 text-xs sm:text-sm">
+            <span class="font-bold text-amber-300">الامتحان القادم:</span>
+            <span id="next-exam-title" class="font-display font-extrabold text-sm sm:text-base"></span>
+            <span class="hidden sm:inline text-indigo-200/70">•</span>
+            <span id="next-exam-date" class="text-indigo-100 text-xs font-medium"></span>
+          </div>
+          <!-- مربعات العداد التنازلي الحي -->
+          <div class="flex flex-wrap items-center gap-1.5 mt-1.5 text-xs font-display font-extrabold tabular-nums">
+            <span class="bg-black/15 border border-white/15 px-2.5 py-0.5 rounded-lg"><span id="cd-days">0</span> يوم</span>
+            <span class="bg-black/15 border border-white/15 px-2.5 py-0.5 rounded-lg"><span id="cd-hours">0</span> ساعة</span>
+            <span class="bg-black/15 border border-white/15 px-2.5 py-0.5 rounded-lg"><span id="cd-mins">0</span> دقيقة</span>
+            <span class="bg-indigo-950/35 text-amber-200 border border-amber-300/40 px-2.5 py-0.5 rounded-lg"><span id="cd-secs">0</span> ثانية</span>
+          </div>
+        </div>
+      </div>
+
+      <a id="next-exam-link" href="#" target="_blank" rel="noopener noreferrer"
+         class="inline-flex items-center justify-center gap-1.5 bg-white text-indigo-700 hover:bg-indigo-50 font-display font-extrabold px-4 py-2 rounded-xl text-xs sm:text-sm transition shrink-0 shadow-sm">
+        <span>فتح مجلد المادة</span>
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+        </svg>
+      </a>
+    </div>
+  </div>
+
   <!-- الترويسة الرئيسية (Header) -->
   <header class="bg-gradient-to-bl from-indigo-700 via-blue-800 to-slate-900 dark:from-indigo-950 dark:via-slate-900 dark:to-slate-950 text-white shadow-lg">
     <div class="max-w-5xl mx-auto px-4 pt-6 pb-8 sm:py-9">
@@ -221,31 +257,34 @@
       </div>
     </section>
 
-    <!-- جدول الامتحانات: متوقف لحد ما المواعيد الجديدة تتعلن -->
+    <!-- عرض جدول الامتحانات (Timeline) -->
     <section id="schedule-view" class="hidden space-y-6 mb-8">
-      <div class="bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 rounded-2xl p-6 sm:p-10 text-center shadow-sm">
-        <div class="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-indigo-50 dark:bg-indigo-950/60 border border-indigo-100 dark:border-indigo-900/60 mb-4">
-          <svg class="w-7 h-7 text-indigo-600 dark:text-indigo-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
-          </svg>
+      <div>
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h2 class="font-display text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white">
+              جدول امتحانات مواد التخصص
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+              خط زمني مرتب بالتاريخ والتوقيت مع الفواصل الزمنية
+            </p>
+          </div>
         </div>
-        <h2 class="font-display text-lg sm:text-2xl font-extrabold text-slate-900 dark:text-white">
-          المواعيد هتتعلن قريب
-        </h2>
-        <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-2 max-w-md mx-auto leading-relaxed">
-          جدول الامتحانات بيتظبط من جديد، وأول ما المواعيد تبقى رسمية هتلاقيها هنا بالتفصيل.
-        </p>
+        <div id="schedule-list" class="space-y-3"></div>
       </div>
 
-      <!-- مجلد المواد التربوية -->
+      <!-- قسم امتحانات المواد التربوية -->
       <div class="bg-emerald-50/80 dark:bg-emerald-950/25 border border-emerald-200/90 dark:border-emerald-900/60 rounded-2xl p-5">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
           <div>
+            <span class="inline-block bg-emerald-600 text-white text-[11px] font-bold px-2.5 py-0.5 rounded-lg mb-1.5">
+              فترة الامتحانات: 14 – 23 يناير 2027
+            </span>
             <h3 class="font-display text-base sm:text-lg font-extrabold text-emerald-950 dark:text-emerald-200">
-              المواد التربوية
+              امتحانات المواد التربوية
             </h3>
             <p class="text-xs sm:text-sm text-emerald-900/75 dark:text-emerald-300/80 mt-0.5">
-              محاضرات وملفات المواد التربوية في مكان واحد
+              مواعيد وتوقيتات امتحانات المواد التربوية وفق الجدول الرسمي
             </p>
           </div>
           <a href="https://drive.google.com/drive/folders/1-W9hPuFknf5eGYW153oyPDhDdztnp6Ob"
@@ -257,6 +296,7 @@
             </svg>
           </a>
         </div>
+        <div id="schedule-edu-list" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
       </div>
     </section>
 
@@ -506,6 +546,11 @@
           studyTime: 'تخلص في 9 ساعات',
           isDanger: false,
           note: '',
+          examTitle: 'معادلات تفاضلية',
+          examDateShort: 'الأربعاء 30 ديسمبر 2026',
+          examTimeShort: '09:00 – 11:00 ص',
+          examText: 'الأربعاء 30 ديسمبر 2026 | 09:00 – 11:00 ص',
+          examISO: '2026-12-30T09:00:00+02:00',
           url: 'https://drive.google.com/drive/folders/1N5j8K_9jKsFc17eoX4LZ2QxCIQwX-_rw',
           icon: 'curve'
         },
@@ -520,6 +565,11 @@
           studyTime: 'تخلص في 6 ساعات',
           isDanger: false,
           note: '',
+          examTitle: 'مقدمة في الإحصاء',
+          examDateShort: 'الاثنين 28 ديسمبر 2026',
+          examTimeShort: '09:00 – 11:00 ص',
+          examText: 'الاثنين 28 ديسمبر 2026 | 09:00 – 11:00 ص',
+          examISO: '2026-12-28T09:00:00+02:00',
           url: 'https://drive.google.com/drive/folders/1anNhSTPlkFixsfVDPFVb6QBWUvXgJjoc',
           icon: 'chart'
         },
@@ -534,6 +584,11 @@
           studyTime: 'تخلص في 4 ساعات',
           isDanger: false,
           note: '',
+          examTitle: 'جبر خطى',
+          examDateShort: 'السبت 26 ديسمبر 2026',
+          examTimeShort: '09:00 – 11:00 ص',
+          examText: 'السبت 26 ديسمبر 2026 | 09:00 – 11:00 ص',
+          examISO: '2026-12-26T09:00:00+02:00',
           url: 'https://drive.google.com/drive/folders/1EGxSnlbKPZmvWJ8pwrfvrkRki2uSBL2c',
           icon: 'matrix'
         },
@@ -548,6 +603,11 @@
           studyTime: 'تخلص في 8 ساعات',
           isDanger: false,
           note: '',
+          examTitle: 'استاتيكا ٢',
+          examDateShort: 'السبت 2 يناير 2027',
+          examTimeShort: '09:00 – 11:00 ص',
+          examText: 'السبت 2 يناير 2027 | 09:00 – 11:00 ص',
+          examISO: '2027-01-02T09:00:00+02:00',
           url: 'https://drive.google.com/drive/folders/1UQ2YdPpwAdnkf5NXbYsZX38H4ImJcpei',
           icon: 'scale'
         },
@@ -562,6 +622,11 @@
           studyTime: 'هتخلص علينا 🙂',
           isDanger: true,
           note: '',
+          examTitle: 'حسبان ٣',
+          examDateShort: 'الاثنين 4 يناير 2027',
+          examTimeShort: '09:00 – 11:00 ص',
+          examText: 'الاثنين 4 يناير 2027 | 09:00 – 11:00 ص',
+          examISO: '2027-01-04T09:00:00+02:00',
           url: 'https://drive.google.com/drive/folders/1hn1YBC554y6OToAEvdH-5QSdU6vrUvwH',
           icon: 'integral'
         },
@@ -576,6 +641,11 @@
           studyTime: 'تخلص في 5 ساعات',
           isDanger: false,
           note: '',
+          examTitle: 'رياضيات حيوية',
+          examDateShort: 'الثلاثاء 12 يناير 2027',
+          examTimeShort: '09:00 – 11:00 ص',
+          examText: 'الثلاثاء 12 يناير 2027 | 09:00 – 11:00 ص',
+          examISO: '2027-01-12T09:00:00+02:00',
           url: 'https://drive.google.com/drive/folders/1qBmvGKL-xYXzW-wr2SRallaI-w849m2r',
           icon: 'dna'
         },
@@ -590,6 +660,11 @@
           studyTime: 'هتخلص علينا 🙂',
           isDanger: true,
           note: '',
+          examTitle: 'هندسة فراغية',
+          examDateShort: 'الأحد 10 يناير 2027',
+          examTimeShort: '09:00 – 11:00 ص',
+          examText: 'الأحد 10 يناير 2027 | 09:00 – 11:00 ص',
+          examISO: '2027-01-10T09:00:00+02:00',
           url: 'https://drive.google.com/drive/folders/11pm2fpN4PDYwsDFSOb5rML1iLavEklIf',
           icon: 'cube'
         },
@@ -606,6 +681,11 @@
           studyTime: 'تخلص في 5 ساعات',
           isDanger: false,
           note: 'محاضرة 8 كانت امتحان',
+          examTitle: 'مهنة التعليم وأدوار المعلم',
+          examDateShort: 'الخميس 14 يناير 2027',
+          examTimeShort: '09:00 – 11:00 ص',
+          examText: 'الخميس 14 يناير 2027 | 09:00 – 11:00 ص',
+          examISO: '2027-01-14T09:00:00+02:00',
           url: 'https://drive.google.com/drive/folders/15q9ceGoPZwekjkUntUFofRudmYyJpXaa',
           icon: 'teacher'
         },
@@ -620,6 +700,11 @@
           studyTime: 'تخلص في 5 ساعات',
           isDanger: false,
           note: '',
+          examTitle: 'تدريس مصغر ١',
+          examDateShort: 'الأحد 17 يناير 2027',
+          examTimeShort: '09:00 – 11:00 ص',
+          examText: 'الأحد 17 يناير 2027 | 09:00 – 11:00 ص',
+          examISO: '2027-01-17T09:00:00+02:00',
           url: 'https://drive.google.com/drive/folders/1dybTZ_jgPBdpMPgo4fXq1px3XiFMNdfQ',
           icon: 'board'
         },
@@ -634,6 +719,11 @@
           studyTime: 'تخلص في 4 ساعات',
           isDanger: false,
           note: '',
+          examTitle: 'قضايا معاصرة والمنهج وتعليم التفكير',
+          examDateShort: 'الأربعاء 20 يناير 2027',
+          examTimeShort: '09:00 – 11:00 ص',
+          examText: 'الأربعاء 20 يناير 2027 | 09:00 – 11:00 ص',
+          examISO: '2027-01-20T09:00:00+02:00',
           url: 'https://drive.google.com/drive/folders/1Ts8JE9UcYuQUDr5L-u80eXGyo2eIBacu',
           icon: 'bulb'
         },
@@ -648,6 +738,11 @@
           studyTime: 'تخلص في 4 ساعات',
           isDanger: false,
           note: '',
+          examTitle: 'التعليم الإلكتروني / تطوير المنهج في مجال التخصص',
+          examDateShort: 'السبت 23 يناير 2027',
+          examTimeShort: '09:00 – 11:00 ص',
+          examText: 'السبت 23 يناير 2027 | 09:00 – 11:00 ص',
+          examISO: '2027-01-23T09:00:00+02:00',
           url: 'https://drive.google.com/drive/folders/1R67HjkRgWCCEf5bo2cn_qjZuX6zrQh8Y',
           icon: 'laptop'
         },
@@ -662,6 +757,11 @@
           studyTime: 'تخلص في 3 ساعات',
           isDanger: false,
           note: '',
+          examTitle: 'التعليم الإلكتروني / تطوير المنهج في مجال التخصص',
+          examDateShort: 'السبت 23 يناير 2027',
+          examTimeShort: '09:00 – 11:00 ص',
+          examText: 'السبت 23 يناير 2027 | 09:00 – 11:00 ص',
+          examISO: '2027-01-23T09:00:00+02:00',
           url: 'https://drive.google.com/drive/folders/1J2Dijan2yibdbBpenUvLDIsihokKi1dG',
           icon: 'layers'
         }
@@ -776,6 +876,17 @@
         } else {
           showToast('تعذّر النسخ التلقائي');
         }
+      }
+
+      /** حساب وتنسيق أيام الفاصل الفعلية بين امتحانين (استبعاد يوم الامتحان نفسه) */
+      function formatDaysGap(calendarDiffDays) {
+        if (calendarDiffDays <= 0) return 'في نفس اليوم';
+        const gapDays = calendarDiffDays - 1;
+        if (gapDays === 0) return 'بدون فاصل (اليوم التالي مباشرة)';
+        if (gapDays === 1) return 'فاصل يوم واحد';
+        if (gapDays === 2) return 'فاصل يومان';
+        if (gapDays >= 3 && gapDays <= 10) return 'فاصل ' + gapDays + ' أيام';
+        return 'فاصل ' + gapDays + ' يومًا';
       }
 
       // =====================================================
@@ -963,6 +1074,8 @@
       const seatsResults = document.getElementById('seats-results');
       const toggleAllSeatsBtn = document.getElementById('toggle-all-seats');
       const toggleAllSeatsLabel = document.getElementById('toggle-all-seats-label');
+      const scheduleList = document.getElementById('schedule-list');
+      const scheduleEduList = document.getElementById('schedule-edu-list');
       const gridMajor = document.getElementById('grid-major');
       const gridEdu = document.getElementById('grid-edu');
       const sectionMajor = document.getElementById('section-major');
@@ -979,6 +1092,16 @@
       const themeLabel = document.getElementById('theme-label');
       const headerShareBtn = document.getElementById('header-share-btn');
       const footerShareBtn = document.getElementById('footer-share-btn');
+
+      // عناصر بانر العداد التنازلي
+      const nextExamBanner = document.getElementById('next-exam-banner');
+      const nextExamTitle = document.getElementById('next-exam-title');
+      const nextExamDate = document.getElementById('next-exam-date');
+      const nextExamLink = document.getElementById('next-exam-link');
+      const cdDays = document.getElementById('cd-days');
+      const cdHours = document.getElementById('cd-hours');
+      const cdMins = document.getElementById('cd-mins');
+      const cdSecs = document.getElementById('cd-secs');
 
       // =====================================================
       // 5. الوضع الفاتح والداكن
@@ -1002,6 +1125,44 @@
           localStorage.setItem('study2027_theme', isDark ? 'dark' : 'light');
         } catch (e) {}
         updateThemeUI();
+      }
+
+      // =====================================================
+      // 6. العداد التنازلي الحي للامتحان القادم
+      // =====================================================
+      function updateNextExamBanner() {
+        const now = Date.now();
+        const upcoming = COURSES
+          .filter(function (c) {
+            return c.examISO && new Date(c.examISO).getTime() > now;
+          })
+          .sort(function (a, b) {
+            return new Date(a.examISO).getTime() - new Date(b.examISO).getTime();
+          });
+
+        if (upcoming.length === 0) {
+          nextExamBanner.classList.add('hidden');
+          return;
+        }
+
+        const next = upcoming[0];
+        const diffMs = Math.max(0, new Date(next.examISO).getTime() - now);
+        const totalSecs = Math.floor(diffMs / 1000);
+        const days = Math.floor(totalSecs / 86400);
+        const hours = Math.floor((totalSecs % 86400) / 3600);
+        const mins = Math.floor((totalSecs % 3600) / 60);
+        const secs = totalSecs % 60;
+
+        nextExamTitle.textContent = next.examTitle || next.name;
+        nextExamDate.textContent = next.examText;
+        nextExamLink.href = next.url;
+
+        cdDays.textContent = String(days);
+        cdHours.textContent = String(hours);
+        cdMins.textContent = String(mins);
+        cdSecs.textContent = String(secs);
+
+        nextExamBanner.classList.remove('hidden');
       }
 
       // =====================================================
@@ -1104,6 +1265,13 @@
 
             ${noteBlock}
 
+            <!-- موعد الامتحان المختصر -->
+            <div class="mt-3 flex items-center gap-1.5 text-xs text-slate-700 dark:text-slate-200 ${isMajor ? 'bg-indigo-50/70 dark:bg-indigo-950/35 border-indigo-200/70 dark:border-indigo-900/50' : 'bg-emerald-50/70 dark:bg-emerald-950/35 border-emerald-200/70 dark:border-emerald-900/50'} border px-2.5 py-2 rounded-xl font-medium">
+              <svg class="w-3.5 h-3.5 ${isMajor ? 'text-indigo-600 dark:text-indigo-400' : 'text-emerald-600 dark:text-emerald-400'} shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+              <span>${course.examText}</span>
+            </div>
           </div>
 
           <!-- أزرار الإجراءات السريعة -->
@@ -1126,6 +1294,336 @@
         `;
 
         return card;
+      }
+
+      // =====================================================
+      // 8. بناء تبويب جدول الامتحانات (Timeline)
+      // =====================================================
+      function renderSchedule() {
+        const now = Date.now();
+        const majorCourses = COURSES
+          .filter(function (c) { return c.category === 'major'; })
+          .sort(function (a, b) {
+            return new Date(a.examISO).getTime() - new Date(b.examISO).getTime();
+          });
+
+        const eduCourses = COURSES
+          .filter(function (c) { return c.category === 'edu'; })
+          .sort(function (a, b) {
+            return new Date(a.examISO).getTime() - new Date(b.examISO).getTime();
+          });
+
+        // تحديد أول امتحان قادم لتمييزه بشارة خاصة
+        let nextExamId = null;
+        for (let i = 0; i < majorCourses.length; i++) {
+          if (new Date(majorCourses[i].examISO).getTime() > now) {
+            nextExamId = majorCourses[i].id;
+            break;
+          }
+        }
+
+        scheduleList.innerHTML = '';
+
+        majorCourses.forEach(function (course, index) {
+          const examTime = new Date(course.examISO).getTime();
+          const isPast = examTime <= now;
+          const isNext = course.id === nextExamId;
+
+          // شارة الفاصل الزمني الفعلي بين الامتحان الحالي والسابق
+          if (index > 0) {
+            const prevDate = new Date(majorCourses[index - 1].examISO);
+            const currDate = new Date(course.examISO);
+            const prevDayStart = new Date(prevDate.getFullYear(), prevDate.getMonth(), prevDate.getDate()).getTime();
+            const currDayStart = new Date(currDate.getFullYear(), currDate.getMonth(), currDate.getDate()).getTime();
+            const diffDays = Math.round((currDayStart - prevDayStart) / 86400000);
+
+            const gapEl = document.createElement('div');
+            gapEl.className = 'flex items-center gap-3 px-3';
+            gapEl.innerHTML = `
+              <div class="w-0.5 h-5 bg-indigo-200 dark:bg-indigo-900/70 mr-4"></div>
+              <span class="text-[11px] font-semibold text-indigo-700 dark:text-indigo-300 bg-indigo-50 dark:bg-indigo-950/60 border border-indigo-200/80 dark:border-indigo-900 px-2.5 py-0.5 rounded-full">
+                ${formatDaysGap(diffDays)}
+              </span>
+            `;
+            scheduleList.appendChild(gapEl);
+          }
+
+          // تحديد حالة الامتحان
+          let statusBadge = '';
+          if (isPast) {
+            statusBadge = '<span class="bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 px-2.5 py-0.5 rounded-lg text-[11px] font-semibold">انتهى</span>';
+          } else if (isNext) {
+            statusBadge = '<span class="bg-indigo-100 dark:bg-indigo-950/70 text-indigo-800 dark:text-indigo-300 border border-indigo-300 dark:border-indigo-700 px-2.5 py-0.5 rounded-lg text-[11px] font-bold">الامتحان القادم</span>';
+          } else {
+            const daysLeft = Math.ceil((examTime - now) / 86400000);
+            statusBadge = '<span class="bg-blue-50 dark:bg-blue-950/60 text-blue-800 dark:text-blue-300 px-2.5 py-0.5 rounded-lg text-[11px] font-semibold">بعد ' + daysLeft + ' يوم</span>';
+          }
+
+          const row = document.createElement('div');
+          row.className = 'bg-white dark:bg-slate-900 border ' +
+            (isNext
+              ? 'border-indigo-400 dark:border-indigo-500 ring-2 ring-indigo-500/15'
+              : 'border-slate-200/90 dark:border-slate-800') +
+            ' rounded-2xl p-4 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3 transition ' +
+            (isPast ? 'opacity-70' : '');
+
+          const scheduleStudyBadge = course.isDanger
+            ? '<span class="bg-rose-100/90 dark:bg-rose-950/70 text-rose-700 dark:text-rose-300 border border-rose-200 dark:border-rose-800 px-2 py-0.5 rounded-lg text-[11px] font-bold">' + course.studyTime + '</span>'
+            : '<span class="bg-sky-50 dark:bg-sky-950/60 text-sky-700 dark:text-sky-300 border border-sky-200/80 dark:border-sky-800 px-2 py-0.5 rounded-lg text-[11px] font-semibold">' + course.studyTime + '</span>';
+
+          row.innerHTML = `
+            <div class="flex items-start gap-3 min-w-0">
+              <div class="w-9 h-9 rounded-xl font-display ${isNext ? 'bg-indigo-600 text-white shadow-sm shadow-indigo-600/25' : 'bg-indigo-50 dark:bg-indigo-950/70 text-indigo-700 dark:text-indigo-300'} flex items-center justify-center font-extrabold text-sm shrink-0">
+                ${index + 1}
+              </div>
+              <div class="min-w-0">
+                <div class="flex flex-wrap items-center gap-2">
+                  <h3 class="font-display font-extrabold text-sm sm:text-base text-slate-900 dark:text-white">${course.examTitle || course.name}</h3>
+                  ${statusBadge}
+                  ${scheduleStudyBadge}
+                </div>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mt-1 font-medium">
+                  ${course.doctor} • ${course.lectures}
+                </p>
+                <div class="flex flex-wrap items-center gap-2 mt-2 text-xs font-semibold text-indigo-800 dark:text-indigo-300">
+                  <span class="inline-flex items-center gap-1 bg-indigo-50 dark:bg-indigo-950/60 px-2.5 py-1 rounded-lg">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                    </svg>
+                    ${course.examDateShort}
+                  </span>
+                  <span class="inline-flex items-center gap-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 px-2.5 py-1 rounded-lg">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    ${course.examTimeShort}
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <a href="${course.url}" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-1.5 bg-indigo-600 hover:bg-indigo-700 text-white font-display font-bold px-4 py-2.5 rounded-xl text-xs sm:text-sm transition shrink-0 shadow-sm shadow-indigo-600/20">
+              <span>فتح المجلد</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+              </svg>
+            </a>
+          `;
+
+          scheduleList.appendChild(row);
+        });
+
+        // قائمة المواد التربوية في تبويب الجدول بالتواريخ والأوقات الدقيقة
+        const eduGroupsByExam = new Map();
+        eduCourses.forEach(function (course) {
+          if (!eduGroupsByExam.has(course.examISO)) eduGroupsByExam.set(course.examISO, []);
+          eduGroupsByExam.get(course.examISO).push(course);
+        });
+        scheduleEduList.innerHTML = '';
+        Array.from(eduGroupsByExam.values()).forEach(function (group) {
+          const course = group[0];
+          const el = document.createElement('a');
+          el.href = group.length > 1 ? 'https://drive.google.com/drive/folders/1-W9hPuFknf5eGYW153oyPDhDdztnp6Ob' : course.url;
+          el.target = '_blank';
+          el.rel = 'noopener noreferrer';
+          el.className = 'flex items-center justify-between gap-2 bg-white dark:bg-slate-900 border border-emerald-200/80 dark:border-emerald-900/60 hover:border-emerald-400 rounded-xl p-3.5 transition';
+          el.innerHTML = `
+            <div class="min-w-0">
+              <div class="flex flex-wrap items-center gap-1.5">
+                <span class="font-display font-extrabold text-xs sm:text-sm text-slate-900 dark:text-white">${course.examTitle || course.name}</span>
+                ${course.elective ? '<span class="bg-purple-100 dark:bg-purple-950/70 text-purple-800 dark:text-purple-300 px-1.5 py-0.5 rounded text-[10px] font-semibold">اختياري</span>' : ''}
+                <span class="bg-sky-50 dark:bg-sky-950/60 text-sky-700 dark:text-sky-300 border border-sky-200/80 dark:border-sky-800 px-1.5 py-0.5 rounded text-[10px] font-semibold">${course.studyTime}</span>
+              </div>
+              <p class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 mt-1 leading-relaxed">${group.length > 1 ? 'اختياري، اختار المادة التي تدرسها' : course.doctor + ' • ' + course.lectures}</p>
+              <div class="flex flex-wrap items-center gap-1.5 mt-2 text-[11px] font-semibold text-emerald-800 dark:text-emerald-300">
+                <span class="inline-flex items-center gap-1 bg-emerald-50 dark:bg-emerald-950/60 px-2 py-0.5 rounded-lg">
+                  <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                  </svg>
+                  ${course.examDateShort}
+                </span>
+                <span class="inline-flex items-center gap-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 px-2 py-0.5 rounded-lg">
+                  <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                  ${course.examTimeShort}
+                </span>
+              </div>
+            </div>
+            <svg class="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+            </svg>
+          `;
+          scheduleEduList.appendChild(el);
+        });
+      }
+
+      // =====================================================
+      // 8.5 بناء تبويب أرقام الجلوس والبطاقة المثبتة
+      // =====================================================
+      function renderPinnedSeat() {
+        const student = pinnedSeat
+          ? SEATS_DATA.find(function (s) { return s.seat === pinnedSeat; })
+          : null;
+
+        if (!student) {
+          pinnedSeatBox.classList.add('hidden');
+          pinnedSeatBox.innerHTML = '';
+          return;
+        }
+
+        pinnedSeatBox.classList.remove('hidden');
+        pinnedSeatBox.innerHTML = `
+          <div class="bg-gradient-to-l from-indigo-700 via-indigo-600 to-blue-600 text-white rounded-2xl p-4 sm:p-5 shadow-md border border-indigo-400/30">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div class="flex items-center gap-3.5 min-w-0">
+                <div class="bg-white/15 border border-white/25 rounded-2xl px-4 py-2.5 text-center shrink-0">
+                  <span class="block text-[10px] font-semibold text-indigo-100">رقم الجلوس</span>
+                  <span class="font-display font-extrabold text-2xl sm:text-3xl tabular-nums tracking-tight">${student.seat}</span>
+                </div>
+                <div class="min-w-0">
+                  <div class="flex flex-wrap items-center gap-1.5 mb-1">
+                    <span class="inline-flex items-center gap-1 bg-amber-300/20 text-amber-200 border border-amber-300/40 px-2 py-0.5 rounded-lg text-[11px] font-bold">
+                      بطاقتك المثبتة
+                    </span>
+                    <span class="bg-white/15 text-indigo-50 px-2 py-0.5 rounded-lg text-[11px] font-semibold">
+                      ${student.status}
+                    </span>
+                    <span class="bg-white/15 text-indigo-50 px-2 py-0.5 rounded-lg text-[11px] font-semibold">
+                      ${student.level}
+                    </span>
+                  </div>
+                  <h3 class="font-display font-extrabold text-base sm:text-lg leading-snug">
+                    ${student.name}
+                  </h3>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 shrink-0">
+                <button type="button" data-copy-seat="${student.seat}"
+                        class="copy-seat-btn flex-1 sm:flex-none inline-flex items-center justify-center gap-1.5 bg-white text-indigo-800 hover:bg-indigo-50 font-display font-bold px-3.5 py-2.5 rounded-xl text-xs transition cursor-pointer shadow-sm">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                  </svg>
+                  <span>نسخ الرقم</span>
+                </button>
+                <button type="button" data-unpin-seat="true"
+                        class="unpin-seat-btn inline-flex items-center justify-center gap-1 bg-white/15 hover:bg-white/25 border border-white/25 text-white font-semibold px-3 py-2.5 rounded-xl text-xs transition cursor-pointer">
+                  <span>إلغاء التثبيت</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      function renderSeats() {
+        renderPinnedSeat();
+
+        const q = normalizeArabic(seatSearchQuery);
+        toggleAllSeatsLabel.textContent = showAllSeats ? 'إخفاء الكشف الكامل' : 'عرض الكشف كاملًا';
+
+        if (!q && !showAllSeats) {
+          seatsStatusText.textContent = 'اكتب اسمك (ثنائي أو ثلاثي) أو رقم جلوسك للوصول الفوري، ويمكنك تثبيت بطاقتك على جهازك.';
+          seatsResults.innerHTML = `
+            <div class="text-center py-10 px-4 bg-white dark:bg-slate-900 border border-dashed border-slate-300 dark:border-slate-700 rounded-2xl">
+              <div class="w-12 h-12 mx-auto mb-3 rounded-2xl bg-indigo-50 dark:bg-indigo-950/60 flex items-center justify-center text-indigo-600 dark:text-indigo-400">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" />
+                </svg>
+              </div>
+              <h3 class="font-display font-bold text-slate-800 dark:text-slate-100 mb-1">ابحث عن رقم جلوسك</h3>
+              <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">ابدأ بكتابة أول حرفين من اسمك أو رقم الجلوس في خانة البحث أعلاه.</p>
+            </div>
+          `;
+          return;
+        }
+
+        const tokens = q ? q.split(' ').filter(Boolean) : [];
+        const matches = tokens.length === 0
+          ? SEATS_DATA
+          : SEATS_DATA.filter(function (student) {
+              return tokens.every(function (token) {
+                return student.norm.indexOf(token) !== -1;
+              });
+            });
+
+        if (q) {
+          seatsStatusText.textContent = matches.length === 0
+            ? 'لا توجد نتائج مطابقة لهذا البحث.'
+            : 'نتائج البحث المطابقة: ' + matches.length;
+        } else {
+          seatsStatusText.textContent = 'عرض كشف أرقام الجلوس بالكامل (مرتبًا حسب رقم الجلوس).';
+        }
+
+        if (matches.length === 0) {
+          seatsResults.innerHTML = `
+            <div class="text-center py-10 px-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl">
+              <h3 class="font-display font-bold text-slate-800 dark:text-slate-100 mb-1">لم يتم العثور على الاسم</h3>
+              <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">تأكد من كتابة الاسم بشكل صحيح أو ابحث بالاسم الأول فقط أو رقم الجلوس.</p>
+            </div>
+          `;
+          return;
+        }
+
+        const fragment = document.createDocumentFragment();
+        matches.forEach(function (student) {
+          const isPinned = pinnedSeat === student.seat;
+          const statusStyle = student.status === 'باقي'
+            ? 'bg-amber-100/90 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 border-amber-200 dark:border-amber-800'
+            : 'bg-emerald-100/90 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800';
+
+          const card = document.createElement('div');
+          card.className = 'bg-white dark:bg-slate-900 border ' +
+            (isPinned
+              ? 'border-indigo-400 dark:border-indigo-500 ring-2 ring-indigo-500/15'
+              : 'border-slate-200/90 dark:border-slate-800') +
+            ' rounded-2xl p-4 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3 transition';
+
+          card.innerHTML = `
+            <div class="flex items-center gap-3.5 min-w-0">
+              <div class="bg-indigo-50 dark:bg-indigo-950/70 border border-indigo-200/80 dark:border-indigo-800/80 text-indigo-700 dark:text-indigo-300 rounded-xl px-3.5 py-2 text-center shrink-0 min-w-[82px]">
+                <span class="block text-[10px] font-semibold text-indigo-500 dark:text-indigo-400">رقم الجلوس</span>
+                <span class="font-display font-extrabold text-lg sm:text-xl tabular-nums">${student.seat}</span>
+              </div>
+              <div class="min-w-0">
+                <h3 class="font-display font-extrabold text-sm sm:text-base text-slate-900 dark:text-white leading-snug">
+                  ${student.name}
+                </h3>
+                <div class="flex flex-wrap items-center gap-1.5 mt-1.5">
+                  <span class="inline-block border ${statusStyle} px-2 py-0.5 rounded-lg text-[11px] font-semibold">
+                    ${student.status}
+                  </span>
+                  <span class="text-[11px] text-slate-500 dark:text-slate-400 font-medium">
+                    ${student.level}
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-2 shrink-0 pt-2 sm:pt-0 border-t sm:border-t-0 border-slate-100 dark:border-slate-800">
+              <button type="button" data-pin-seat="${student.seat}"
+                      class="pin-seat-btn flex-1 sm:flex-none inline-flex items-center justify-center gap-1.5 ${isPinned ? 'bg-indigo-600 text-white' : 'bg-indigo-50 hover:bg-indigo-100 dark:bg-indigo-950/60 dark:hover:bg-indigo-900/60 text-indigo-700 dark:text-indigo-300'} font-display font-bold px-3.5 py-2 rounded-xl text-xs transition cursor-pointer">
+                <svg class="w-4 h-4" fill="${isPinned ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z" />
+                </svg>
+                <span>${isPinned ? 'بطاقتي المثبتة' : 'تثبيت كرقمي'}</span>
+              </button>
+              <button type="button" data-copy-seat="${student.seat}"
+                      class="copy-seat-btn inline-flex items-center justify-center gap-1.5 bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 font-semibold px-3 py-2 rounded-xl text-xs transition cursor-pointer">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+                <span>نسخ</span>
+              </button>
+            </div>
+          `;
+          fragment.appendChild(card);
+        });
+
+        seatsResults.innerHTML = '';
+        seatsResults.appendChild(fragment);
       }
 
       // =====================================================
@@ -1170,6 +1668,7 @@
 
         if (activeMainTab === 'schedule') {
           emptyState.classList.add('hidden');
+          renderSchedule();
           return;
         }
 
@@ -1195,8 +1694,10 @@
           return true;
         });
 
-        const majorItems = filtered.filter(function (c) { return c.category === 'major'; });
-        const eduItems = filtered.filter(function (c) { return c.category === 'edu'; });
+        const majorItems = filtered.filter(function (c) { return c.category === 'major'; })
+          .sort(function (a, b) { return new Date(a.examISO).getTime() - new Date(b.examISO).getTime(); });
+        const eduItems = filtered.filter(function (c) { return c.category === 'edu'; })
+          .sort(function (a, b) { return new Date(a.examISO).getTime() - new Date(b.examISO).getTime(); });
 
         gridMajor.innerHTML = '';
         gridEdu.innerHTML = '';
@@ -1232,7 +1733,7 @@
       const SHARE_MESSAGE =
         '📚 *ماتريل تانيه (الترم الأول) | 2027*\n' +
         'الفرقة الثانية — شعبة الرياضيات | كلية التربية - جامعة سوهاج\n\n' +
-        '🌐 رابط الموقع (الفهرس + أرقام الجلوس):\n' +
+        '🌐 رابط الموقع (الفهرس + جدول الامتحانات + أرقام الجلوس والعداد التنازلي):\n' +
         SITE_URL + '\n\n' +
         'بالتوفيق للجميع في الامتحانات';
 
@@ -1241,7 +1742,7 @@
         if (navigator.share) {
           navigator.share({
             title: 'ماتريل تانية (الترم الأول) | 2027',
-            text: '📚 ماتريل تانيه (الترم الأول) | 2027 — الفرقة الثانية شعبة الرياضيات (كلية التربية - جامعة سوهاج)\nفهرس المواد وأرقام الجلوس:',
+            text: '📚 ماتريل تانيه (الترم الأول) | 2027 — الفرقة الثانية شعبة الرياضيات (كلية التربية - جامعة سوهاج)\nفهرس المواد وجدول الامتحانات وأرقام الجلوس والعداد التنازلي:',
             url: SITE_URL
           }).catch(function (err) {
             if (!err || err.name !== 'AbortError') {
@@ -1403,7 +1904,7 @@
         { tag: 'نصيحة سريعة', text: 'الرياضيات الحيوية 6 محاضرات بس، خفيفة وبتلم درجات.. متسيبهاش لليلة الامتحان عشان تضحك وأنت خارج من اللجنة.' },
         { tag: 'زاوية تانية', text: 'الهندسة الفراغية بتقولك: لو المسألة مش واضحة في 2D، غيّر زاوية نظرك وشوفها في 3D.. ونفس الكلام على المذاكرة!' },
         { tag: 'احتمالات مؤكدة', text: 'من قوانين الإحصاء: احتمال إنك تجيب تقدير عالي بيزيد طرديًا كل ما تقفل السوشيال ميديا نص ساعة وتفتح المحاضرة.' },
-        { tag: 'خطة ذكية', text: 'لمّ التربوي مع التخصص أول بأول.. كل مادة تخلصها بتخفف اللي جاي، بدل ما تتكدس في الآخر.' },
+        { tag: 'خطة ذكية', text: 'مواد التربوي من 10 لـ 17 يناير.. يعني بعد ما تخلص التخصص هتتنفس وتلمّهم برواقة، ركّز بس في اللي جاي دلوقتي.' },
         { tag: 'طبطبة علمية', text: 'لو حاسس إنك ناسي كل حاجة، ده إحساس طبيعي 100% قبل الامتحان.. أول ما تمسك الورقة المخ بيفتح الأرشيف لوحده.' },
         { tag: 'نور في آخر النفق', text: 'شد حيلك، أيام بسيطة وهترجع تنام براحتك من غير ما تحلم بتكامل ثلاثي ولا معادلة تفاضلية من الرتبة التانية.' },
         { tag: 'خطوة بخطوة', text: 'مش مطلوب منك تبقى أينشتاين النهاردة.. مطلوب بس تذاكر محاضرة واحدة بتركيز، والباقي بيجرّ بعضه.' },
@@ -1501,7 +2002,11 @@
 
       // التشغيل الأولي عند تحميل الصفحة
       updateThemeUI();
+      updateNextExamBanner();
       renderCourses();
+
+      // تحديث العداد التنازلي كل ثانية
+      setInterval(updateNextExamBanner, 1000);
     })();
   </script>
 </body>
